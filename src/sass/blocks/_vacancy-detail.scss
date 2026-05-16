@@ -1,0 +1,61 @@
+.vacancy-detail {
+    position: relative;
+    min-height: 65.6rem;
+    padding: 21.4rem 0 8rem 0;
+    background: url("../images/vacancy_detail_bg.png") center center/cover no-repeat;
+    border-radius: 0 0 10rem 10rem;
+
+    &__card {
+        width: 73rem;
+        min-height: 36.2rem;
+        background-color: var(--primary-color);
+        padding: 3.5rem 5rem;
+        border-radius: 1.2rem;
+
+        &-name {
+            overflow-wrap: break-word;
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: var(--text-color);
+            font-style: normal;
+        }
+
+        &-description {
+            margin-top: 1.4rem;
+            font-size: 1.8rem;
+            font-weight: 400;
+            color: var(--text-color);
+            font-style: normal;
+            overflow-wrap: break-word;
+        }
+
+        &-price {
+            margin-top: 3.2rem;
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: var(--text-color);;
+            font-style: normal;
+        }
+
+        &-btn {
+            margin-top: 3.2rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 20rem;
+            height: 4.8rem;
+            font-style: normal;
+            font-size: 1.8rem;
+            font-weight: 500;
+            color: var(--text-color);
+            border: 2px solid var(--bg-color-white);
+            border-radius: 3rem;
+            background: transparent;
+            cursor: pointer;
+        }
+    }
+
+
+
+
+}

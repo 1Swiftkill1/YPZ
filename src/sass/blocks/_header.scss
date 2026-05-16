@@ -1,0 +1,165 @@
+.header {
+  height: 23.6rem;
+  background-color: var(--primary-color);
+
+  &__wrapper {
+    padding-top: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    row-gap: 55px;
+  }
+
+  &__height-block {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__low-block {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__logo-link {
+    display: flex;
+    align-items: center;
+    column-gap: 1.4rem;
+    text-decoration: none;
+  }
+
+  &__logo-name {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 1.6rem;
+    color: var(--color-logo-name);
+    width: 17.9rem;
+  }
+
+  &__society {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 1.6rem;
+    color: var(--text-color);
+    width: 33.1rem;
+    line-height: 2.2rem;
+  }
+
+  &__telephone {
+    display: flex;
+    align-items: center;
+    column-gap: 1.2rem;
+  }
+
+  &__number {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 1.6rem;
+    text-decoration-line: underline;
+    color: var(--text-color);
+  }
+
+  &__mail-block {
+    display: flex;
+    align-items: center;
+    column-gap: 1.2rem;
+  }
+
+  &__mail {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 1.6rem;
+    color: var(--text-color);
+    text-decoration: none;
+  }
+
+  &__network {
+    display: flex;
+    align-items: center;
+    column-gap: 1.2rem;
+  }
+
+  &__standard {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 1.6rem;
+    color: var(--text-color);
+    width: 27.4rem;
+    line-height: 2.4rem;
+  }
+
+  &__menu {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    column-gap: 4.4rem;
+
+    &-link {
+      font-style: normal;
+      font-weight: 700;
+      font-size: 2rem;
+      color: var(--text-color);
+      text-decoration: none;
+    }
+  }
+
+
+  &__buttons {
+    display: flex;
+    align-items: center;
+    column-gap: 3.2rem;
+  }
+
+  &__authorization-btn,
+  &__registration-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 17.4rem;
+    height: 4.8rem;
+    border: 1px solid var(--bg-color-white);
+    border-radius: 3rem;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 1.8rem;
+    color: var(--text-color);
+    text-decoration: none;
+    transition: all 0.3s ease-in-out;
+
+    &:hover {
+      background-color: var(--bg-color-white);
+      color: var(--header-btn-hover-text-color);
+      box-shadow: 0 0px 5px rgba(255, 255, 255, 0.3);
+    }
+  }
+
+  &__account-basket-wrapper {
+    display: flex;
+    align-items: center;
+    column-gap: 2rem;
+  }
+
+  &__burger-menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__spin {
+    animation: rotate3d 5s infinite linear;
+    transform-style: preserve-3d;
+  }
+
+  @keyframes rotate3d {
+    0% {
+      transform: rotateY(0deg) rotateX(10deg);
+    }
+    50% {
+      transform: rotateY(180deg) rotateX(20deg);
+    }
+    100% {
+      transform: rotateY(360deg) rotateX(10deg);
+    }
+  }
+
+}

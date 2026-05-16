@@ -1,0 +1,25 @@
+.notification {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44.6rem;
+    min-height: 6.1rem;
+    background-color: #0F9DE3;
+    border-radius: 1.2rem;
+    position: fixed;
+    top: 3rem;
+    right: -100%;
+    z-index: 5000;
+    transition: right 0.5s ease-in-out;
+
+    &_active {
+        right: 3rem;
+    }
+
+    &__text {
+        font-size: 2rem;
+        font-style: normal;
+        font-weight: 500;
+        color: var(--text-color);
+    }
+}

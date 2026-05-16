@@ -1,0 +1,126 @@
+@use "./base/variables";
+@use "./blocks/header";
+@use "./blocks/promo";
+@use "./blocks/title";
+@use "./blocks/main-service";
+@use "./blocks/description";
+@use "./blocks/buttons";
+@use "./blocks/about";
+@use "./blocks/history";
+@use "./blocks/statistics";
+@use "./blocks/partners";
+@use "./blocks/contacts";
+@use "./blocks/footer";
+@use "./blocks/container";
+@use "./blocks/products";
+@use "./blocks/registration";
+@use "./blocks/login";
+@use "./blocks/product";
+@use "./blocks/vacancy";
+@use "./blocks/vacancy-detail";
+@use "./blocks/bid";
+@use "./blocks/profile";
+@use "./blocks/profile-content";
+@use "./blocks/details-section";
+@use "./blocks/page-header";
+@use "./blocks/basket";
+@use "./blocks/forgot-password";
+@use "./blocks/cookie-banner";
+@use "./blocks/reset-done";
+@use "./blocks/order-form";
+@use "./blocks/order-success";
+@use "./blocks/policy";
+@use "./blocks/verify";
+@use "./blocks/notification";
+@use "./blocks/text-danger";
+@use "./blocks/media";
+
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+
+html {
+  font-size: 62.5%;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", serif;
+}
+
+
+.slick-prev {
+  top: 80%;
+  transform: translateY(-80%);
+  left: 7rem;
+  position: absolute;
+  z-index: 1;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.slick-next {
+  top: 80%;
+  transform: translateY(-80%);
+  right: 7rem;
+  position: absolute;
+  z-index: 1;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.slick-prev img {
+  width: 8rem;
+  height: 8rem;
+}
+
+.slick-next img {
+  width: 8rem;
+  height: 8rem;
+}
+
+.slick-dots {
+  position: absolute;
+  bottom: -5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.slick-dots li {
+  margin: 0 0.5rem;
+}
+
+.slick-dots li button {
+  width: 1.2rem;
+  height: 1.2rem;
+  padding: 0;
+  border: 2px solid white;
+  border-radius: 50%;
+  background: transparent;
+  color: transparent;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.slick-dots li.slick-active button {
+  background-color: white;
+}
+
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  will-change: opacity, transform;
+}
+
+.main_bg {
+  background-color: #131313;
+}

@@ -1,0 +1,44 @@
+.profile {
+    height: 30.1rem;
+    padding: 10rem 0 5rem 0;
+    background: url('../images/profile_bg.png') center center/cover no-repeat;
+    border-radius: 0 0 10rem 10rem;
+
+    &__tabs-menu {
+        margin-top: 4.4rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        column-gap: 5.2rem;
+        list-style-type: none;
+    }
+
+    &__tabs-item {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 2rem;
+        font-weight: 700;
+        color: var(--color-white);
+        font-style: normal;
+        cursor: pointer;
+        padding: 1.6rem 1.2rem; 
+        min-width: 12.6rem; 
+        height: 5.6rem;
+        border-radius: 1.2rem;
+        transition: all 0.3s ease; 
+
+        &:nth-child(2) {
+            min-width: 20.6rem;
+        }
+
+        &:nth-child(3) {
+            min-width: 23.6rem;
+        }
+
+        &_active {
+            background-color: var(--profile-tabs-color);
+            color: var(--profile-text-color);
+        }
+    }
+}

@@ -1,0 +1,175 @@
+.login {
+    min-height: 83.4rem;
+    background: url('../images/login_bg.png') center center/cover no-repeat;
+    padding: 10rem 0 17.8rem 0;
+
+    &__title {
+        font-style: normal;
+        font-weight: 500;
+        font-size: 4.5rem;
+        color: var(--white-color-text);
+        text-align: center;
+    }
+
+    &__wrapper {
+        margin-top: 9rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    &__main-block {
+        min-height: 42rem;
+        width: 100.5rem;
+        padding: 3.2rem 3.3rem 3.2rem 4.8rem;
+        border-radius: 2rem;
+        background: linear-gradient(to right, var(--login-register-bg-color) 56.5rem, transparent 56.5rem),
+            url('../images/login_form_bg.png') right center/44rem 100% no-repeat;
+    }
+
+    &__content {
+        display: flex;
+        column-gap: 4.5rem;
+    }
+
+    &__subtitle {
+        width: 43.2rem;
+        margin-left: 10.8rem;
+        font-style: normal;
+        font-weight: 500;
+        font-size: 2.8rem;
+        color: var(--text-color);
+
+    }
+
+    &__form {
+        margin-top: 3.4rem;
+    }
+
+    &__label {
+        display: block;
+        margin-bottom: 1.3rem;
+        font-style: normal;
+        font-weight: 400;
+        font-size: 1.6rem;
+        color: var(--text-color);
+    }
+
+    &__form-group {
+        margin-bottom: 2rem;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+
+
+    &__input {
+        width: 46.9rem;
+        background: transparent;
+        border: none;
+        border-bottom: 1px solid var(--bg-color-white);
+        color: var(--text-color);
+        padding: 2px 0;
+        font-style: normal;
+        font-weight: 400;
+        font-size: 2rem;
+    }
+
+
+    &__submit-btn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 3rem;
+        width: 46.5rem;
+        height: 6rem;
+        border: none;
+        background-color: var(--btn-color-blue);
+        color: var(--white-color-text);
+        font-style: normal;
+        font-weight: 400;
+        font-size: 1.6rem;
+        cursor: pointer;
+    }
+
+    &__form-link-wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        row-gap: 2rem;
+    }
+
+    &__form-link-title {
+        color: var(--white-color-text);
+        font-style: normal;
+        font-weight: 500;
+        font-size: 2.8rem;
+    }
+
+    &__form-link-description {
+        color: var(--white-color-text);
+        font-style: normal;
+        font-weight: 400;
+        font-size: 2rem;
+    }
+
+    &__form-link {
+        margin-top: 1.3rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 28.2rem;
+        height: 6rem;
+        border-radius: 3rem;
+        color: var(--white-color-text);
+        font-style: normal;
+        font-weight: 500;
+        font-size: 1.8rem;
+        text-decoration: none;
+        border: 1px solid var(--white-border);
+    }
+
+    &__form-link-list {
+        display: flex;
+        flex-direction: column;
+        row-gap: 0.8rem;
+        list-style-type: none;
+    }
+
+    &__form-link-item {
+        margin-top: 2rem;
+        position: relative;
+        padding-left: 4.2rem;
+        font-style: normal;
+        font-weight: 400;
+        font-size: 1.6rem;
+        color: var(--white-color-text);
+
+        &::after {
+            content: '';
+            position: absolute;
+            left: 0; 
+            top: 50%; 
+            transform: translateY(-50%); 
+            display: block;
+            width: 2.4rem;
+            height: 2.4rem;
+            background: url('../icons/login_check_mark.svg') center center/contain no-repeat;
+        }
+    }
+
+    &__forgot-password {
+        margin-top: 2.8rem;
+        font-style: normal;
+        font-weight: 400;
+        font-size: 1.8rem;
+        color: var(--text-color);
+
+        &-link {
+            font-weight: 700;
+            color: var(--text-color);
+        }
+    }
+
+}

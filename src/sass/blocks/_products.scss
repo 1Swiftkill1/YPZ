@@ -1,0 +1,122 @@
+.products {
+  min-height: 107.8rem;
+  background-color: var(--bg-color);
+  padding: 9rem 0 10rem 0;
+
+  &__tabs {
+    margin-top: 4rem;
+    display: grid;
+    grid-template-columns: 41.2rem 19rem 31.2rem 41.2rem;
+    grid-template-rows: repeat(1, minmax(4.8rem, auto));
+    grid-auto-rows: minmax(4.8rem, auto);
+    list-style-type: none;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 2rem;
+    color: var(--text-color);
+    transform: skew(-35deg);
+    column-gap: 2.6rem;
+  }
+
+  &__tab {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid var(--tab-active-box-shadow-color);
+    cursor: pointer;
+    transition: all 0.5s ease;
+
+    span {
+      transform: skew(35deg);
+    }
+
+    &-active {
+      background-color: var(--tab-active-color);
+      color: var(--tab-active-text-color);
+      box-shadow: 0 0 1rem var(--tab-active-box-shadow-color);
+    }
+
+    &:hover {
+      background-color: var(--tab-active-color);
+      color: var(--tab-active-text-color);
+      box-shadow: 0 0 1rem var(--tab-active-box-shadow-color);
+    }
+  }
+
+  &__content-item {
+    display: none;
+
+    &-active {
+      display: block;
+    }
+  }
+
+  &__cards {
+    margin-top: 4rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(10rem, 31rem));
+    grid-auto-rows: minmax(38rem, auto);
+    column-gap: 6.6rem;
+    row-gap: 4rem;
+  }
+
+  &__card {
+    background-color: var(--primary-color);
+    border-radius: 1.2rem;
+
+    &-name {
+      font-style: normal;
+      font-weight: 400;
+      font-size: 1.6rem;
+      color: var(--text-color);
+    }
+
+    &-price {
+      margin-top: 2rem;
+      font-style: normal;
+      font-weight: 600;
+      font-size: 2rem;
+      color: var(--text-color);
+    }
+
+    &-btn {
+      margin-top: 2rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-style: normal;
+      font-weight: 500;
+      font-size: 1.6rem;
+      color: var(--text-color);
+      text-decoration: none;
+      border: 2px solid var(--white-border-color);
+      border-radius: 3rem;
+      width: 15.2rem;
+      height: 3.8rem;
+    }
+
+    &-wrapper {
+      padding: 1.2rem 1rem 1.2rem 1.6rem;
+    }
+  }
+
+  &__img-block {
+    border-radius: 1.2rem 1.2rem 0 0;
+    background-color: var(--bg-product-color);
+    width: 100%;
+    height: calc(100% - 16.7rem);
+
+    img {
+      object-fit: cover;
+      width: 100%;
+    }
+  }
+
+  &__title {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 4.5rem;
+    color: var(--text-color);
+    text-align: center;
+  }
+}

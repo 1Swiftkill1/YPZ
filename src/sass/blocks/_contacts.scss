@@ -1,0 +1,124 @@
+.contacts {
+  height: 256.2rem;
+  background-color: var(--bg-color);
+  padding-top: 10.2rem;
+
+  &__height-block {
+    margin-top: 6rem;
+    display: flex;
+    justify-content: center;
+    column-gap: 10rem;
+  }
+
+  &__title-block {
+    display: flex;
+    align-items: center;
+    column-gap: 1.4rem;
+  }
+
+  &__title {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 3.2rem;
+    color: var(--text-color);
+
+    &-subtitle {
+      margin-top: 1.8rem;
+      font-style: normal;
+      font-weight: 700;
+      font-size: 3.2rem;
+      text-align: center;
+      color: var(--text-color);
+    }
+
+    &_fz {
+      margin-top: 9rem;
+      font-size: 4.5rem;
+      text-align: center;
+    }
+
+    &_mt {
+      margin-top: 0;
+    }
+  }
+
+  &__address {
+    margin-top: 2.4rem;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 1.6rem;
+    line-height: 3.6rem;
+    color: var(--text-color);
+    width: 36.9rem;
+  }
+
+  &__telephone {
+    margin-top: 2.4rem;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 1.6rem;
+    color: var(--text-color);
+    text-decoration: none;
+  }
+
+  &__email {
+    margin-top: 2.4rem;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 1.6rem;
+    color: var(--text-color);
+    text-decoration: none;
+  }
+
+  &__table-wrapper {
+    width: 84.5rem;
+    margin: 0 auto;
+    margin-top: 6rem;
+    display: grid;
+    grid-template-columns: auto 37.3rem;
+    align-items: center;
+    row-gap: 8px;
+    position: relative;
+  }
+
+  &__table-name {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 2.4rem;
+    color: var(--text-color);
+    text-align: left;
+  }
+
+  &__table-information {
+    font-style: normal;
+    font-weight: 500;
+    font-size: 1.6rem;
+    color: var(--text-color);
+    line-height: 2.5rem;
+    text-decoration: none;
+    text-align: left;
+  }
+
+  &__table-card {
+    display: contents;
+
+    &::after {
+      content: "";
+      display: block;
+      width: 100%;
+      height: 2px;
+      background-color: var(--contact-line-color);
+      grid-column: span 2;
+    }
+  }
+
+  &__maps {
+    margin-top: 6rem;
+  }
+
+  &__map {
+    width: 100%;
+    height: 89.5rem;
+    border: none;
+  }
+}

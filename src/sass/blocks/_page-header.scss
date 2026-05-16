@@ -1,0 +1,36 @@
+.page-header {
+    &__title-wrapper {
+        display: flex;
+        align-items: center;
+    }
+
+    &__title-block {
+        flex-grow: 1;
+        text-align: center;
+    }
+
+    &__link-back-block {
+        position: absolute;
+        display: flex;
+        align-items: center;
+        column-gap: 1.2rem;
+        text-decoration: none;
+    }
+
+    &__link-back {
+        font-size: 2rem;
+        font-weight: 400;
+        font-style: normal;
+        color: var(--text-color);
+        text-decoration: none;
+    }
+
+    &__date {
+        margin-top: 1.2rem;
+        text-align: center;
+        font-size: 2rem;
+        font-weight: 400;
+        font-style: normal;
+        color: var(--text-color);
+    }
+}

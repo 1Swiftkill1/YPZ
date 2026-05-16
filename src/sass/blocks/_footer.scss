@@ -1,0 +1,118 @@
+.footer {
+  height: 608px;
+  background-color: var(--primary-color);
+  padding: 6rem 0 2rem 0;
+
+  &__logo-link {
+    display: flex;
+    align-items: center;
+    column-gap: 1.4rem;
+    text-decoration: none;
+  }
+
+  &__wrapper {
+    margin-top: 4.4rem;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__logo-name {
+    width: 27.8rem;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 2.4rem;
+    line-height: normal;
+    letter-spacing: 0.05em;
+    text-align: left;
+    color: #30bbff;
+  }
+
+  &__menu {
+    display: flex;
+    flex-direction: column;
+    list-style-type: none;
+    row-gap: 2rem;
+
+    &-link {
+      font-style: normal;
+      font-weight: 500;
+      font-size: 2rem;
+      color: var(--text-color);
+      text-decoration: none;
+    }
+  }
+
+  &__political-block {
+    display: flex;
+    flex-direction: column;
+    row-gap: 2rem;
+  }
+
+  &__information {
+    width: 69.8rem;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 2rem;
+    line-height: 31px;
+    color: var(--text-color);
+  }
+
+  &__political-link {
+    font-style: normal;
+    font-weight: 500;
+    font-size: 2rem;
+    color: var(--text-color);
+  }
+
+  &__contact-block {
+    display: flex;
+    flex-direction: column;
+    row-gap: 2rem;
+  }
+
+  &__address {
+    width: 32.9rem;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 2rem;
+    line-height: 31px;
+    text-decoration: underline;
+    color: var(--text-color);
+  }
+
+  &__number {
+    font-style: normal;
+    font-weight: 500;
+    font-size: 2rem;
+    line-height: 31px;
+    text-decoration: underline;
+    color: var(--text-color);
+
+    a {
+      font-style: normal;
+      font-weight: 500;
+      font-size: 2rem;
+      line-height: 31px;
+      text-decoration: underline;
+      color: var(--text-color);
+    }
+  }
+
+  &__mail {
+    font-style: normal;
+    font-weight: 500;
+    font-size: 2rem;
+    line-height: 31px;
+    text-decoration: underline;
+    color: var(--text-color);
+
+    a {
+      font-style: normal;
+      font-weight: 500;
+      font-size: 2rem;
+      line-height: 31px;
+      text-decoration: underline;
+      color: var(--text-color);
+    }
+  }
+}

@@ -1,0 +1,45 @@
+.statistics {
+  height: 48.2rem;
+  background: url("../images/history_bg.png") center center/cover no-repeat;
+  padding: 15rem 0 15rem 0;
+
+  &__number {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 5rem;
+    color: var(--white-color-text);
+  }
+
+  &__title {
+    width: 39.9rem;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 2rem;
+    color: var(--white-color-text);
+  }
+
+  &__blocks {
+    display: grid;
+    grid-template-columns: 28.3rem 24.9rem 38.4rem;
+    grid-template-rows: repeat(1, minmax(6.1rem, auto));
+    grid-auto-rows: minmax(6.1rem, auto);
+    justify-content: center;
+    column-gap: 5.4rem;
+  }
+
+  &__low-blocks {
+    margin-top: 4.5rem;
+    display: grid;
+    grid-template-columns: 52.9rem 52.3rem;
+    grid-template-rows: repeat(1, minmax(6.1rem, auto));
+    grid-auto-rows: minmax(6.1rem, auto);
+    justify-content: center;
+    column-gap: 5.4rem;
+  }
+
+  &__block {
+    display: flex;
+    align-items: center;
+    column-gap: 2rem;
+  }
+}

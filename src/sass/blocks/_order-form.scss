@@ -1,0 +1,71 @@
+.order-form {
+    min-height: 79.8rem;
+    padding: 10rem 0;
+    background: url('../images/forgot_effect_bg.png') center center/cover no-repeat;
+
+    &__block {
+        width: 55.6rem;
+        min-height: 48.4rem;
+        background-color: var(--primary-color);
+        border-radius: 1.2rem;
+        margin: 0 auto;
+        margin-top: 8rem;
+    }
+    
+    &__form {
+        margin: 0 auto;
+        width: 46.8rem;
+    }
+
+    &__form-field-wrapper {
+        padding-top: 3.2rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        row-gap: 3.2rem;
+    }
+
+    &__form-field {
+        display: flex;
+        flex-direction: column;
+        row-gap: 0.8rem;
+    }
+
+    &__label {
+        font-size: 1.6rem;
+        font-style: normal;
+        font-weight: 400;
+        color: var(--text-color);
+    }
+
+    &__input {
+        width: 46.9rem;
+        background: transparent;
+        border: none;
+        border-bottom: 1px solid #fff;
+        color: var(--text-color);
+        padding: 2px 0;
+        font-style: normal;
+        font-weight: 400;
+        font-size: 2rem;
+    }
+
+    &__form-btn {
+        margin-top: 4.4rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 4.8rem;
+        border: none;
+        border: 1px solid #fff;
+        background: transparent;
+        font-size: 1.8rem;
+        font-style: normal;
+        font-weight: 500;
+        color: var(--text-color);
+        border-radius: 3rem;
+        text-decoration: none;
+        cursor: pointer;
+    }
+}

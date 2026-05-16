@@ -1,0 +1,29 @@
+.promo {
+  height: 764px;
+  padding: 17.6rem 0 15rem 0;
+  background: url("../images/main_bg.webp") center (center/cover) no-repeat;
+
+  @supports not (background-image: url("../images/main_bg.webp")) {
+    background: url("../images/main_bg.png") center (center/cover) no-repeat;
+  }
+
+  &__title {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 4.5rem;
+    color: var(--text-color);
+    width: 64.7rem;
+    line-height: 6.1rem;
+  }
+
+
+  &__descr {
+    margin-top: 3.3rem;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 1.9rem;
+    line-height: 3.1rem;
+    color: var(--gray-color-text);
+    width: 60.2rem;
+  }
+}

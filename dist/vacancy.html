@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Вакансии</title>
+
+    <link rel="icon" type="image/x-icon" href="favicon/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="favicon/android-icon-192x192.png">
+
+    <link rel="stylesheet" href="css/slick.css">
+    <link rel="stylesheet" href="css/style.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header__burger-wrapper">
+                <div class="header__wrapper">
+                    <div class="header__height-block">
+                        <a href="index.html" class="header__logo-link">
+                            <img src="icons/Logo.svg" class="header__logo" alt="Логотип Юрьев-Польский завод Промсвязь">
+                            <div class="header__logo-name">Юрьев-Польский завод “Промсвязь”</div>
+                        </a>
+                        <div class="header__society">Открытое акционерное общество “Юрьев-Польский завод “Промсвязь”
+                        </div>
+                        <div class="header__telephone">
+                            <img src="icons/telephone.svg" alt="Телефон">
+                            <a href="tel:4924622120" class="header__number">(49246) 2-21-20</a>
+                        </div>
+                        <div class="header__mail-block">
+                            <img src="icons/Mail.svg" alt="Почта">
+                            <a href="mailto:zavod@yps.ru" class="header__mail">zavod@yps.ru</a>
+                        </div>
+                        <div class="header__network">
+                            <img src="icons/network.svg" alt="Мир">
+                            <div class="header__standard">Система качества отвечает стандарту ИСО 9001-2015</div>
+                        </div>
+                    </div>
+                        <div class="header__burger-menu">
+                        <nav class="header__nav" aria-label="Основное меню">
+                            <ul class="header__menu">
+                                <li class="header__menu-item">
+                                    <a href="products.html" class="header__menu-link">Продукция</a>
+                                </li>
+                                <li class="header__menu-item"><a href="partners.html"
+                                        class="header__menu-link">Партнеры</a></li>
+                                <li class="header__menu-item"><a href="#" class="header__menu-link">Вакансии</a></li>
+                                <li class="header__menu-item"><a href="about.html" class="header__menu-link"> О нас</a>
+                                </li>
+                                <li class="header__menu-item"><a href="contact.html"
+                                        class="header__menu-link">Контакты</a></li>
+                            </ul>
+                        </nav>
+                        <div class="header__buttons">
+                            <a href="login.html" class="header__authorization-btn">Авторизация</a>
+                            <a href="registration.html" class="header__registration-btn">Регистрация</a>
+                        </div>
+                    </div>
+                    <div class="header__burger-icon">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    
+
+    <section class="vacancy">
+        <div class="container">
+            <h1 class="title title_center">Вакансии</h1>
+            <div class="vacancy__wrapper">
+                <div class="vacancy__filters">
+                    <div class="vacancy__filter">
+                        <h2 class="vacancy__filter-name">Опыт</h2>
+                        <ul class="vacancy__filter-menu">
+                            <li class="vacancy__filter-menu-item"><input id="No-experience" type="checkbox" class="vacancy__filter-menu-input"><label for="No-experience" class="vacancy__filter-menu-label">Без опыта</label></li>
+                            <li class="vacancy__filter-menu-item"><input id="Up-to-a-year" type="checkbox" class="vacancy__filter-menu-input"><label for="Up-to-a-year" class="vacancy__filter-menu-label">До года</label></li>
+                            <li class="vacancy__filter-menu-item"><input id="From-1-year" type="checkbox" class="vacancy__filter-menu-input"><label for="From-1-year" class="vacancy__filter-menu-label">От 1 года</label></li>
+                            <li class="vacancy__filter-menu-item"><input id="More-than-2-years" type="checkbox" class="vacancy__filter-menu-input"><label for="More-than-2-years" class="vacancy__filter-menu-label">Более 2 лет</label></li>
+                        </ul>
+                    </div>
+                    <div class="vacancy__filter">
+                        <h2 class="vacancy__filter-name">Тип занятости</h2>
+                        <ul class="vacancy__filter-menu">
+                            <li class="vacancy__filter-menu-item"><input id="Full" type="checkbox" class="vacancy__filter-menu-input"><label for="Full" class="vacancy__filter-menu-label">Полная</label></li>
+                            <li class="vacancy__filter-menu-item"><input id="Partial" type="checkbox" class="vacancy__filter-menu-input"><label for="Partial" class="vacancy__filter-menu-label">Частичная</label></li>
+                        </ul>
+                    </div>
+                    <div class="vacancy__filter">
+                        <h2 class="vacancy__filter-name">График работы</h2>
+                        <ul class="vacancy__filter-menu">
+                            <li class="vacancy__filter-menu-item"><input id="Removable" type="checkbox" class="vacancy__filter-menu-input"><label for="Removable" class="vacancy__filter-menu-label">Сменный</label></li>
+                            <li class="vacancy__filter-menu-item"><input id="Complete" type="checkbox" class="vacancy__filter-menu-input"><label for="Complete" class="vacancy__filter-menu-label">Полный</label></li>
+                            <li class="vacancy__filter-menu-item"><input id="Flexible" type="checkbox" class="vacancy__filter-menu-input"><label for="Flexible" class="vacancy__filter-menu-label">Гибкий</label></li>
+                        </ul>
+                    </div>
+                    <div class="vacancy__filter">
+                        <h2 class="vacancy__filter-name">Уровень квалификации</h2>
+                        <ul class="vacancy__filter-menu">
+                            <li class="vacancy__filter-menu-item"><input id="Elementary" type="checkbox" class="vacancy__filter-menu-input"><label for="Elementary" class="vacancy__filter-menu-label">Начальный</label></li>
+                            <li class="vacancy__filter-menu-item"><input id="Average" type="checkbox" class="vacancy__filter-menu-input"><label for="Average" class="vacancy__filter-menu-label">Средний</label></li>
+                            <li class="vacancy__filter-menu-item"><input id="High" type="checkbox" class="vacancy__filter-menu-input"><label for="High" class="vacancy__filter-menu-label">Высокий</label></li>
+                        </ul>
+                    </div>
+                    <div class="vacancy__filter">
+                        <h2 class="vacancy__filter-name">Зарплата</h2>
+                        <ul class="vacancy__filter-menu">
+                            <li class="vacancy__filter-menu-item"><input id="salaryUnder30k" type="checkbox" class="vacancy__filter-menu-input"><label for="salaryUnder30k" class="vacancy__filter-menu-label">До 30 000 ₽</label></li>
+                            <li class="vacancy__filter-menu-item"><input id="salary30kTo50k" type="checkbox" class="vacancy__filter-menu-input"><label for="salary30kTo50k" class="vacancy__filter-menu-label">От 30 000 до 50 000 ₽</label></li>
+                            <li class="vacancy__filter-menu-item"><input id="salaryOver50k" type="checkbox" class="vacancy__filter-menu-input"><label for="salaryOver50k" class="vacancy__filter-menu-label">От 50 000 ₽</label></li>
+                        </ul>
+                    </div>
+                    <a href="#" class="vacancy__filter-btn">Очистить фильтры</a>
+                </div>
+                <div class="vacancy__content">
+                    <div class="vacancy__cards">
+                        <div class="vacancy__card">
+                            <div class="vacancy__card-left-content">
+                                <h2 class="vacancy__card-title">Оператор станков с ЧПУ</h2>
+                                <div class="vacancy__card-description">Идейные соображения высшего порядка, а также повышение уровня гражданского сознания однозначно определяет каждого участника как способного принимать собственные решения касаемо дальнейших направлений развития.</div>
+                                <div class="vacancy__card-tags">
+                                    <div class="vacancy__card-tag">До года</div>
+                                    <div class="vacancy__card-tag">Теги</div>
+                                    <div class="vacancy__card-tag">Теги</div>
+                                </div>
+                            </div>
+                            <div class="vacancy__card-right-content">
+                                <div class="vacancy__card-price">От 25 000 ₽</div>
+                                <a href="#" class="vacancy__card-btn">Откликнуться</a>
+                            </div>
+                        </div>
+                        <div class="vacancy__card">
+                            <div class="vacancy__card-left-content">
+                                <h2 class="vacancy__card-title">Оператор станков с ЧПУ</h2>
+                                <div class="vacancy__card-description">Идейные соображения высшего порядка, а также повышение уровня гражданского сознания однозначно определяет каждого участника как способного принимать собственные решения касаемо дальнейших направлений развития.</div>
+                                <div class="vacancy__card-tags">
+                                    <div class="vacancy__card-tag">До года</div>
+                                    <div class="vacancy__card-tag">Теги</div>
+                                    <div class="vacancy__card-tag">Теги</div>
+                                </div>
+                            </div>
+                            <div class="vacancy__card-right-content">
+                                <div class="vacancy__card-price">От 25 000 ₽ до 35 000 р</div>
+                                <a href="#" class="vacancy__card-btn">Откликнуться</a>
+                            </div>
+                        </div>
+                        <div class="vacancy__card">
+                            <div class="vacancy__card-left-content">
+                                <h2 class="vacancy__card-title">Оператор станков с ЧПУ</h2>
+                                <div class="vacancy__card-description">Идейные соображения высшего порядка, а также повышение уровня гражданского сознания однозначно определяет каждого участника как способного принимать собственные решения касаемо дальнейших направлений развития.</div>
+                                <div class="vacancy__card-tags">
+                                    <div class="vacancy__card-tag">До года</div>
+                                    <div class="vacancy__card-tag">Теги</div>
+                                    <div class="vacancy__card-tag">Теги</div>
+                                </div>
+                            </div>
+                            <div class="vacancy__card-right-content">
+                                <div class="vacancy__card-price">От 25 000 ₽</div>
+                                <a href="#" class="vacancy__card-btn">Откликнуться</a>
+                            </div>
+                        </div>
+                        <div class="vacancy__card">
+                            <div class="vacancy__card-left-content">
+                                <h2 class="vacancy__card-title">Оператор станков с ЧПУ</h2>
+                                <div class="vacancy__card-description">Идейные соображения высшего порядка, а также повышение уровня гражданского сознания однозначно определяет каждого участника как способного принимать собственные решения касаемо дальнейших направлений развития.</div>
+                                <div class="vacancy__card-tags">
+                                    <div class="vacancy__card-tag">До года</div>
+                                    <div class="vacancy__card-tag">Теги</div>
+                                    <div class="vacancy__card-tag">Теги</div>
+                                </div>
+                            </div>
+                            <div class="vacancy__card-right-content">
+                                <div class="vacancy__card-price">От 25 000 ₽</div>
+                                <a href="#" class="vacancy__card-btn">Откликнуться</a>
+                            </div>
+                        </div>
+                        <div class="vacancy__card">
+                            <div class="vacancy__card-left-content">
+                                <h2 class="vacancy__card-title">Оператор станков с ЧПУ</h2>
+                                <div class="vacancy__card-description">Идейные соображения высшего порядка, а также повышение уровня гражданского сознания однозначно определяет каждого участника как способного принимать собственные решения касаемо дальнейших направлений развития.</div>
+                                <div class="vacancy__card-tags">
+                                    <div class="vacancy__card-tag">До года</div>
+                                    <div class="vacancy__card-tag">Теги</div>
+                                    <div class="vacancy__card-tag">Теги</div>
+                                </div>
+                            </div>
+                            <div class="vacancy__card-right-content">
+                                <div class="vacancy__card-price">От 25 000 ₽</div>
+                                <a href="#" class="vacancy__card-btn">Откликнуться</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="vacancy__pagination">
+                <ul class="vacancy__pagination-list">
+                    <!-- Кнопка "Назад" -->
+                    <li class="vacancy__pagination-item">
+                        <a href="#" class="vacancy__pagination-link vacancy__pagination-link_prev" aria-label="Предыдущая страница">
+                            <span class="vacancy__pagination-arrow">&laquo;</span>
+                        </a>
+                    </li>
+            
+                    <!-- Страницы -->
+                    <li class="vacancy__pagination-item">
+                        <a href="#" class="vacancy__pagination-link vacancy__pagination-link_active">1</a>
+                    </li>
+                    <li class="vacancy__pagination-item">
+                        <a href="#" class="vacancy__pagination-link">2</a>
+                    </li>
+                    <li class="vacancy__pagination-item">
+                        <a href="#" class="vacancy__pagination-link">3</a>
+                    </li>
+            
+                    <!-- Троеточие -->
+                    <li class="vacancy__pagination-item vacancy__pagination-item_ellipsis">
+                        <span class="vacancy__pagination-ellipsis">...</span>
+                    </li>
+            
+                    <!-- Последняя страница -->
+                    <li class="vacancy__pagination-item">
+                        <a href="#" class="vacancy__pagination-link">10</a>
+                    </li>
+            
+                    <!-- Кнопка "Вперед" -->
+                    <li class="vacancy__pagination-item">
+                        <a href="#" class="vacancy__pagination-link vacancy__pagination-link_next" aria-label="Следующая страница">
+                            <span class="vacancy__pagination-arrow">&raquo;</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+
+    <footer class="footer">
+        <div class="container">
+            <a href="index.html" class="footer__logo-link">
+                <img src="icons/footerLogo.svg" class="footer__logo-img" alt="Логотип Юрьев-Польский завод Промсвязь">
+                <div class="footer__logo-name">Юрьев-Польский завод “Промсвязь”</div>
+            </a>
+            <div class="footer__wrapper">
+                <nav class="footer__nav">
+                    <ul class="footer__menu">
+                        <li class="footer__menu-item"><a href="products.html" class="footer__menu-link">Продукция</a>
+                        </li>
+                        <li class="footer__menu-item"><a href="partners.html" class="footer__menu-link">Партнеры</a>
+                        </li>
+                        <li class="footer__menu-item"><a href="#" class="footer__menu-link">Вакансии</a></li>
+                        <li class="footer__menu-item"><a href="about.html" class="footer__menu-link">О нас</a></li>
+                        <li class="footer__menu-item"><a href="contact.html" class="footer__menu-link">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="footer__political-block">
+                    <p class="footer__information">
+                        Обращаем ваше внимание на то, что данный интернет-сайт, носит исключительно информационный
+                        характер и ни при каких условиях не является публичной офертой, определяемой положениями Статьи
+                        437 Гражданского кодекса Российской Федерации.
+                    </p>
+                    <a href="#" class="footer__political-link">Политика конфиденциальности</a>
+                </div>
+                <div class="footer__contact-block">
+                    <div class="footer__address-block">
+                        <address class="footer__address">Адрес: 601800, РФ, г. Юрьев-Польский, Набережная ул., 80
+                        </address>
+                    </div>
+                    <div class="footer__telephone-block">
+                        <div class="footer__number">Телефон для связи: <br> <a href="tel:4924622120">(49246) 2-21-20</a>
+                        </div>
+                    </div>
+                    <div class="footer__mail-block">
+                        <div class="footer__mail">Почта: <br> <a href="mailto:zavod@yps.ru">zavod@yps.ru</a></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <div class="cookie-banner">
+        <div class="cookie-banner__wrapper">
+            <div class="cookie-banner__img-text-wrapper">
+                <div class="cookie-banner__img-wrapper">
+                    <img class="cookie-banner__img" src="icons/cookie.svg" alt="Печенька">
+                </div>
+                <p class="cookie-banner__text">Мы используем cookie для улучшения вашего опыта на нашем сайте. Продолжая использовать сайт, вы соглашаетесь с использованием cookie.</p>
+            </div>
+
+            <div class="cookie-banner__btn-close-wrapper">
+                <button class="cookie-banner__btn">
+                    <img src="icons/union.svg" alt="Печенька">
+                    Принять
+                </button>
+                <div class="cookie-banner__close"></div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-migrate-3.4.1.min.js" crossorigin="anonymous"></script>
+    <script src="js/slick.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.1/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

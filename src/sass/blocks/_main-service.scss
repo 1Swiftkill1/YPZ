@@ -1,0 +1,43 @@
+.main-service {
+  height: auto;
+  background-color: var(--bg-color);
+
+  &__height-block {
+    padding-top: 8rem;
+  }
+
+  &__slide {
+    position: relative;
+    margin-top: 5.7rem;
+
+    &-text {
+      position: absolute;
+      top: 7rem;
+      left: 3rem;
+      width: 42.8rem;
+      font-style: normal;
+      font-weight: 500;
+      font-size: 1.9rem;
+      color: var(--color-white);
+    }
+
+    &-descr {
+      margin-top: 2rem;
+      font-style: normal;
+      font-weight: 500;
+      font-size: 1.9rem;
+      line-height: 3.1rem;
+      color: var(--color-white);;
+    }
+  }
+
+  &__slide-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__slide-link {
+    display: block;
+  }
+}

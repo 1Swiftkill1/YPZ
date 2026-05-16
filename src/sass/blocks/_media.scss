@@ -1,0 +1,3468 @@
+@media (max-width: 1200px) {
+    .container {
+        max-width: 90vw;
+    }
+
+    .title,
+    .promo__title,
+    .history__title,
+    .contacts__title {
+        font-size: 3.5rem;
+    }
+
+
+
+    .promo__title {
+        line-height: 4.5rem;
+    }
+
+    .description {
+        margin-top: 3rem;
+        width: 50rem;
+        font-size: 1.6rem;
+        line-height: 2.6rem;
+    }
+
+    .header {
+        height: 20rem;
+
+        &__wrapper {
+            padding-top: 2rem;
+            row-gap: 40px;
+        }
+
+        &__menu {
+            column-gap: 2.5rem;
+
+            &-link {
+                font-size: 1.6rem;
+            }
+        }
+
+        &__logo {
+            width: 7rem;
+            height: 7rem;
+
+            &-name {
+                font-size: 1.4rem;
+                width: 15rem;
+            }
+        }
+
+        &__society {
+            display: none;
+        }
+
+        &__telephone,
+        &__mail-block {
+            column-gap: 1rem;
+        }
+
+        &__number,
+        &__mail {
+            font-size: 1.6rem;
+        }
+
+        &__buttons {
+            column-gap: 2.5rem;
+        }
+
+        &__authorization-btn,
+        &__registration-btn {
+            width: 13rem;
+            height: 4rem;
+            font-size: 1.6rem;
+        }
+
+        &__standard {
+            font-size: 1.6rem;
+            width: 21.4rem;
+        }
+
+        &__account-basket-img {
+            width: 4rem;
+            height: 4rem;
+
+        }
+    }
+
+
+
+    .promo {
+        height: 55rem;
+        padding: 6rem 0 11rem;
+
+        .button {
+            margin-top: 4rem;
+        }
+    }
+
+    .main-service {
+        height: 86.9rem;
+
+        &__height-block {
+            padding-top: 4rem;
+        }
+
+        &__slide-img {
+            width: 100%;
+            height: 54rem;
+            object-fit: cover;
+        }
+    }
+
+    .about {
+        height: auto;
+        padding: 6rem 0 8rem;
+
+        &__cards {
+            grid-template-columns: repeat(2, 42rem);
+            row-gap: 4rem;
+        }
+
+        &__card {
+            padding-left: 2rem;
+            gap: 4rem;
+
+            &-number {
+                font-size: 5rem;
+            }
+
+            &-title {
+                font-size: 1.7rem;
+            }
+        }
+    }
+
+
+    .main-service {
+        .title {
+            &_width {
+                width: 48.9rem;
+              }
+        }
+    }
+
+    .footer {
+        height: auto;
+        padding: 4rem 0 2rem;
+
+        &__logo-name {
+            text-align: center;
+        }
+
+        &__wrapper {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        &__logo-link {
+            flex-direction: column;
+            row-gap: 1rem;
+        }
+
+        &__menu {
+            flex-direction: row;
+            justify-content: space-between;
+            column-gap: 2rem;
+            row-gap: 1.5rem;
+        }
+
+        &__information,
+        &__contact-block {
+            text-align: center;
+            margin: 5rem auto 0;
+            font-size: 1.8rem;
+            line-height: 2.8rem;
+        }
+    }
+
+    .partners {
+        height: 278rem;
+
+        &__text {
+            width: 90rem;
+        }
+    }
+
+    .history {
+        height: 330rem;
+
+        &__text {
+            width: 90rem;
+        }
+
+        &__title {
+            font-size: 3.5rem;
+        }
+
+        &__products {
+            grid-template-columns: repeat(auto-fit, 35.3rem);
+
+            &-card img {
+                width: 100%;
+            }
+        }
+
+        &__peculiarities {
+            grid-template-columns: repeat(2, minmax(0, 50rem));
+            grid-template-rows: repeat(5, 7rem);
+            row-gap: 3rem;
+            column-gap: 10rem;
+        }
+
+        &__peculiarity {
+            padding-left: 7rem;
+            border-radius: 4rem;
+
+            &-gear::before {
+                top: 1.5rem;
+                left: 2.5rem;
+                width: 3.5rem;
+                height: 3.5rem;
+            }
+
+            &-description {
+                width: 35rem;
+                font-size: 1.6rem;
+            }
+        }
+    }
+
+
+
+    .statistics {
+        height: auto;
+        padding: 10rem 0;
+
+        &__number {
+            font-size: 4rem;
+        }
+
+        &__title {
+            width: auto;
+            font-size: 1.8rem;
+        }
+
+        &__blocks {
+            grid-template-columns: repeat(3, 1fr);
+            column-gap: 3rem;
+        }
+
+        &__low-blocks {
+            grid-template-columns: repeat(2, 1fr);
+            column-gap: 3rem;
+        }
+
+        &__block {
+            column-gap: 1.5rem;
+        }
+    }
+
+    .contacts {
+        height: 246.2rem;
+
+        &__title {
+            font-size: 3rem;
+
+            &_fz {
+                font-size: 3.5rem;
+            }
+
+            &-subtitle {
+                font-size: 3rem;
+            }
+        }
+
+        &__table-name {
+            font-size: 2rem;
+        }
+
+        &__map {
+            pointer-events: none;
+        }
+    }
+
+    .products {
+        padding: 6rem 0 8rem 0;
+
+        &__tabs {
+            grid-template-columns: repeat(2, 2fr);
+            grid-template-rows: repeat(2, minmax(4.8rem, auto));
+            column-gap: 2rem;
+            row-gap: 2rem;
+            transform: skewX(0deg);
+        }
+
+        &__tab {
+            font-size: 1.8rem;
+            height: 4.2rem;
+            border-radius: 1rem;
+
+            span {
+                transform: skewX(0deg);
+            }
+        }
+
+        &__cards {
+            grid-template-columns: repeat(auto-fit, minmax(10rem, 27rem));
+            column-gap: 4rem;
+            justify-content: center;
+        }
+
+        &__card {
+            &-name {
+                font-size: 1.6rem;
+            }
+
+            &-price {
+                font-size: 1.8rem;
+            }
+
+            &-btn {
+                width: 14rem;
+                height: 3.5rem;
+                font-size: 1.6rem;
+            }
+        }
+
+        &__title {
+            font-size: 4rem;
+        }
+
+        &__img-block {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+
+    .login {
+        height: 70rem;
+        padding: 8rem 0 15rem 0;
+
+        &__title {
+            font-size: 3.8rem;
+        }
+
+        &__wrapper {
+            margin-top: 7rem;
+        }
+
+        &__main-block {
+            width: 85rem;
+            height: 38rem;
+            padding: 2.5rem 2.5rem 2.5rem 3.5rem;
+            background: linear-gradient(to right, #252323 48rem, transparent 48rem),
+                url('../images/login_form_bg.png') right center/37rem 100% no-repeat;
+        }
+
+        &__subtitle {
+            width: 36rem;
+            margin-left: 8rem;
+            font-size: 2.4rem;
+        }
+
+        &__input {
+            width: 40rem;
+        }
+
+        &__submit-btn {
+            width: 40rem;
+            height: 5.5rem;
+        }
+
+        &__form-link {
+            margin-top: 0;
+            width: 24rem;
+            height: 5.5rem;
+            font-size: 1.6rem;
+        }
+
+        &__form-link-title {
+            font-size: 2.4rem;
+        }
+
+        &__form-link-description {
+            font-size: 1.8rem;
+        }
+
+        &__form-link-item {
+            font-size: 1.4rem;
+            padding-left: 3.5rem;
+
+            &::after {
+                width: 2rem;
+                height: 2rem;
+            }
+        }
+    }
+
+    .registration {
+        min-height: 90rem;
+        padding: 8rem 0 4rem 0;
+
+        &__title {
+            font-size: 3.8rem;
+        }
+
+        &__wrapper {
+            margin-top: 7rem;
+        }
+
+        &__main-block {
+            width: 85rem;
+            min-height: 70rem;
+            padding: 2.5rem 2.5rem 2.5rem 3.5rem;
+            background: linear-gradient(to right, #252323 48rem, transparent 48rem),
+                url('../images/register_form_bg.png') right center/37rem 100% no-repeat;
+        }
+
+        &__content {
+            column-gap: 8rem;
+        }
+
+        &__subtitle {
+            margin-left: 8rem;
+            font-size: 2.4rem;
+        }
+
+        &__input {
+            width: 40rem;
+        }
+
+        .text-danger {
+            width: 40rem;
+        }
+
+        &__submit-btn {
+            width: 38rem;
+            height: 5.5rem;
+        }
+
+        &__form-link {
+            width: 24rem;
+            height: 5.5rem;
+            font-size: 1.6rem;
+            margin-top: 3.5rem;
+        }
+
+        &__form-link-title {
+            font-size: 2.4rem;
+        }
+
+        &__form-link-description {
+            font-size: 1.8rem;
+        }
+    }
+
+    .vacancy {
+        height: auto;
+        padding: 8rem 0;
+
+        &__wrapper {
+            flex-direction: column;
+            align-items: center;
+            margin-top: 6rem;
+            row-gap: 8rem;
+        }
+
+        &__filters {
+            position: static;
+            width: 100%;
+            flex-direction: row;
+            justify-content: center;
+            flex-wrap: wrap;
+            row-gap: 3rem;
+            column-gap: 3rem;
+        }
+
+        &__filter {
+            width: 22rem;
+
+            &-menu {
+                grid-template-columns: repeat(1, 1fr);
+            }
+
+            &-btn {
+                margin-top: 4rem;
+                width: 60%;
+            }
+        }
+
+        &__cards {
+            grid-template-columns: 1fr;
+            width: 100%;
+        }
+
+        &__card {
+            flex-direction: column;
+            padding: 3rem;
+            align-items: center;
+            text-align: center;
+
+            &-left-content {
+                max-width: 100%;
+            }
+
+            &-tags {
+                justify-content: center;
+            }
+
+            &-right-content {
+                margin-top: 2rem;
+                align-items: center;
+            }
+
+            &-btn {
+                margin-top: 2rem;
+            }
+        }
+
+        &__pagination {
+            margin-top: 4rem;
+        }
+    }
+
+    .profile-content {
+        padding: 6rem 0;
+        height: auto;
+
+        &__block-wrapper {
+            margin-top: 6rem;
+            row-gap: 2.8rem;
+        }
+
+        &__block {
+            justify-content: center;
+            row-gap: 3rem;
+            flex-direction: column;
+            min-height: 20rem;
+        }
+
+        &__table {
+            margin-left: 4rem;
+            width: 80rem;
+
+            &-th,
+            &-td {
+                padding: 1rem;
+                font-size: 1.8rem;
+            }
+
+            &-th span {
+                font-size: 2.4rem;
+            }
+
+            &-td span {
+                font-size: 1.8rem;
+            }
+        }
+
+        &__table-btns-wrapper {
+            margin-left: 8rem;
+            column-gap: 2rem;
+            margin-left: 0;
+        }
+
+        &__table-btn {
+            width: 15rem;
+            height: 4.2rem;
+            font-size: 1.6rem;
+        }
+    }
+
+    .details-section {
+        padding: 8rem 0 12rem 0;
+
+        &__table-block {
+            width: 100%;
+            background: #252323;
+        }
+
+        &__table {
+            min-width: 70rem;
+
+            &-header {
+                font-size: 2rem;
+
+                &::after {
+                    right: -2rem;
+                }
+
+                &:first-child {
+                    width: 20rem;
+                }
+
+                &:not(:first-child) {
+                    padding-left: 6rem;
+                }
+            }
+
+            &-data {
+                font-size: 1.8rem;
+
+                &_width {
+                    width: 20rem;
+                }
+
+                &:not(:first-child) {
+                    padding-left: 6rem;
+                }
+            }
+        }
+
+        &__low-block-wrapper {
+            column-gap: 4rem;
+        }
+
+        &__status-sum,
+        &__rejection-title {
+            font-size: 1.8rem;
+        }
+
+        &__rejection-textarea {
+            width: 40rem;
+            height: 8rem;
+            font-size: 1.8rem;
+        }
+    }
+
+
+    .basket {
+        min-height: 80rem;
+        padding: 8rem 0;
+
+        &__wrapper {
+            margin-top: 6rem;
+            row-gap: 3.6rem;
+        }
+
+        &__product {
+
+            height: 16rem;
+        }
+
+        &__product-img-delete-name-wrapper {
+            column-gap: 2.4rem;
+        }
+
+        &__product-img-block {
+            width: 22rem;
+            height: 16rem;
+        }
+
+        &__product-name {
+            width: 28rem;
+            font-size: 1.8rem;
+        }
+
+        &__product-delete-name {
+            font-size: 1.8rem;
+        }
+
+        &__product-counter-sum-wrapper {
+            column-gap: 3rem;
+        }
+
+        &__product-counter-decrease,
+        &__product-counter-increase {
+            width: 4.5rem;
+            height: 3.5rem;
+            font-size: 2.4rem;
+        }
+
+        &__product-counter-value {
+            font-size: 2.4rem;
+        }
+
+        &__sum {
+            font-size: 2rem;
+        }
+
+        &__total-sum {
+            margin-top: 4rem;
+            font-size: 2rem;
+        }
+    }
+
+    .cookie-banner {
+        width: 90%;
+        height: 8rem;
+        bottom: -10rem;
+
+        &_visible {
+            bottom: 2rem;
+        }
+
+        &__wrapper {
+            column-gap: 2rem;
+        }
+
+        &__img-text-wrapper {
+            column-gap: 1.5rem;
+        }
+
+        &__img {
+            width: 5rem;
+            height: 5rem;
+        }
+
+        &__text {
+            width: 60rem;
+            font-size: 1.7rem;
+        }
+
+        &__btn {
+            width: 12rem;
+            height: 3.8rem;
+            font-size: 1.5rem;
+        }
+
+        &__btn-close-wrapper {
+            column-gap: 3rem;
+        }
+
+        &__close {
+            width: 2.5rem;
+            height: 2.5rem;
+        }
+    }
+
+    .reset-done {
+        &__block {
+            width: auto;
+        }
+    }
+
+    .product {
+        height: auto;
+        padding: 6rem 0 8rem 0;
+
+        &__content {    
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            row-gap: 5rem;
+        }
+
+        &__block-img {
+            width: 50rem;
+            height: 50rem;
+        }
+
+        &__block-content {
+            order: -1;
+            width: 90%;
+            margin-top: 3rem;
+        }
+
+        &__price-btn-wrapper {
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            column-gap: 2rem;
+            margin-top: 5rem;
+        }
+
+        &__btn {
+            width: 16rem;
+            height: 4.5rem;
+            font-size: 1.8rem;
+        }
+
+        &__characteristics {
+            margin: 1.2rem 0 0 0;
+            align-items: center;
+
+            &-item {
+                font-size: 1.8rem;
+            }
+        }
+    }
+
+}
+
+@media (max-width: 992px) {
+    .container {
+        max-width: 90vw;
+    }
+
+    .title,
+    .partners__title {
+        font-size: 2.8rem;
+    }
+
+    .description {
+        margin-top: 3rem;
+        font-size: 1.6rem;
+        line-height: 2.4rem;
+        width: 100%;
+        max-width: 45rem;
+    }
+
+    .main-service {
+        height: auto;
+    }
+
+    .header {
+        height: 10rem;
+
+        &__network,
+        &__mail-block,
+        &__telephone {
+            display: none;
+        }
+
+        &__burger {
+            &-menu {
+                position: fixed;
+                top: 0;
+                left: -100%;
+                width: 50%;
+                height: 100vh;
+                background: rgba(0, 0, 0, 0.9);
+                box-shadow: -2px 0 10px rgba(0, 0, 0, 0.5);
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                transition: left 0.4s ease-in-out;
+                z-index: 3;
+
+                &.active {
+                    left: 0;
+                }
+            }
+
+            &-icon {
+                position: absolute;
+                top: 3.5rem;
+                right: 2rem;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                width: 35px;
+                height: 35px;
+                cursor: pointer;
+                gap: 6px;
+                z-index: 3000;
+
+                span {
+                    display: block;
+                    width: 100%;
+                    height: 3px;
+                    background: #fff;
+                    border-radius: 2px;
+                    transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+                }
+
+                &.active span {
+                    &:nth-child(1) {
+                        transform: translateY(7px) rotate(45deg);
+                    }
+
+                    &:nth-child(2) {
+                        opacity: 0;
+                    }
+
+                    &:nth-child(3) {
+                        transform: translateY(-10px) rotate(-45deg);
+                    }
+                }
+            }
+        }
+
+        &__menu {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            text-align: center;
+
+            &-link {
+                color: #fff;
+                font-size: 18px;
+                text-decoration: none;
+                transition: color 0.3s;
+            }
+        }
+
+        &__buttons {
+            margin-top: 3rem;
+            display: flex;
+            flex-direction: column;
+            gap: 3rem;
+        }
+
+        &__account-basket-wrapper {
+            margin-top: 3rem;
+            flex-direction: column;
+            gap: 3rem;
+        }
+    }
+
+    .main-service,
+    .about,
+    .history,
+    .statistics,
+    .contacts,
+    .partners,
+    .login,
+    .registration {
+        height: auto;
+    }
+
+
+
+    .promo {
+        height: 50rem;
+        padding: 5rem 0 8rem 0;
+
+        &__title {
+            font-size: 3rem;
+            line-height: 4rem;
+            width: 100%;
+            max-width: 45rem;
+        }
+
+
+    }
+
+    .button {
+        margin-top: 3.5rem;
+        width: 20rem;
+        height: 5rem;
+        font-size: 1.8rem;
+    }
+
+    .about {
+        padding: 12rem 0 100px;
+
+        &__cards {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 4rem;
+            justify-content: center;
+        }
+
+        &__card {
+            padding-left: 2rem;
+            gap: 3rem;
+            border-radius: 3rem;
+
+            &-number {
+                font-size: 5rem;
+            }
+        }
+    }
+
+    .history {
+        padding: 8rem 0;
+
+        &__text {
+            width: 90%;
+        }
+
+        &__products {
+            grid-template-columns: repeat(2, 30rem);
+            grid-template-rows: auto;
+            gap: 4rem;
+
+            &-card img {
+                width: 100%;
+            }
+
+            &-name {
+                font-size: 1.8rem;
+
+                &_width {
+                    width: 100%;
+                }
+            }
+        }
+
+        &__peculiarities {
+            grid-template-columns: minmax(0, 50rem);
+            grid-template-rows: repeat(9, 7rem);
+            row-gap: 3rem;
+            justify-content: center;
+        }
+
+        &__peculiarity {
+            padding-left: 7rem;
+
+            &-description {
+                width: 40rem;
+                font-size: 1.6rem;
+            }
+
+            &-gear::before {
+                top: 50%;
+                transform: translateY(-50%);
+            }
+        }
+    }
+
+    .statistics {
+        padding: 8rem 0;
+
+        &__blocks {
+            grid-template-columns: repeat(3, 1fr);
+            column-gap: 3rem;
+        }
+
+        &__low-blocks {
+            grid-template-columns: repeat(2, 1fr);
+            column-gap: 3rem;
+        }
+
+        &__number {
+            font-size: 4rem;
+        }
+
+        &__title {
+            width: auto;
+            font-size: 1.8rem;
+        }
+    }
+
+    .contacts {
+        padding-top: 8rem;
+
+        &__height-block {
+            column-gap: 5rem;
+        }
+
+        &__title_fz {
+            font-size: 3.5rem;
+        }
+
+        &__table {
+            &-wrapper {
+                width: 100%;
+                padding: 0 2rem;
+            }
+
+            &-name {
+                font-size: 2rem;
+            }
+        }
+
+        &__map {
+            height: 70rem;
+        }
+    }
+
+    .partners {
+        padding: 7rem 0 10rem;
+
+        &__title {
+            margin-top: 5rem;
+            font-size: 2.8rem;
+        }
+
+        &__text {
+            width: 90%;
+        }
+
+        &__description {
+            font-size: 1.7rem;
+            line-height: 2.8rem;
+        }
+
+        &__divider {
+            margin: 4rem;
+        }
+
+        &__card {
+            padding: 0 4rem;
+            height: 15rem;
+            margin-top: 4rem;
+
+            &-information {
+                row-gap: 0.8rem;
+
+                &-content {
+                    font-size: 1.4rem;
+                }
+            }
+        }
+    }
+
+
+    .login,
+    .registration {
+        padding: 6rem 0 8rem;
+
+        &__title {
+            font-size: 3.2rem;
+        }
+
+        .text-danger {
+            width: 35rem;
+        }
+
+        &__wrapper {
+            margin-top: 5rem;
+        }
+
+        &__main-block {
+            width: 100%;
+            height: 100%;
+            max-width: 70rem;
+            padding: 2.5rem 2rem 2.5rem 2.5rem;
+            background: linear-gradient(to right, #252323 65%, transparent 65%),
+                url('../images/login_form_bg.png') right center/35% 100% no-repeat;
+        }
+
+        &__subtitle {
+            margin-left: 9rem;
+            font-size: 2rem;
+        }
+
+        &__content {
+            column-gap: 0;
+        }
+
+        &__input,
+        &__submit-btn {
+            width: 35rem;
+        }
+
+        &__form-link {
+            width: 20rem;
+            height: 5rem;
+            font-size: 1.4rem;
+
+            &-title {
+                text-align: center;
+            }
+
+            &-description {
+                text-align: center;
+            }
+        }
+    }
+
+    .registration {
+        &__content {
+            column-gap: 9rem;
+        }
+    }
+
+    .footer {
+        height: auto;
+        padding: 4rem 0 2rem;
+
+        &__wrapper {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            row-gap: 3rem;
+        }
+
+        &__logo {
+            &-link {
+                flex-direction: column;
+                row-gap: 1.5rem;
+
+                img {
+                    width: 11rem;
+                    height: 11rem;
+                }
+            }
+
+            &-name {
+                text-align: center;
+                font-size: 2rem;
+                width: 30rem;
+            }
+        }
+
+        &__menu,
+        &__contact-block {
+            justify-content: center;
+            text-align: center;
+        }
+
+        &__menu {
+            flex-wrap: wrap;
+            column-gap: 3rem;
+            row-gap: 2rem;
+
+            &-link {
+                font-size: 1.8rem;
+            }
+        }
+
+        &__information,
+        &__address,
+        &__number,
+        &__mail,
+        a {
+            font-size: 1.8rem;
+        }
+    }
+
+    .vacancy {
+        padding: 8rem 0;
+
+        &__wrapper {
+            margin-top: 8rem;
+            flex-direction: column;
+            align-items: center;
+            row-gap: 2rem;
+        }
+
+        &__filters {
+            width: 100%;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            position: static;
+            margin-bottom: 4rem;
+
+        }
+
+        &__filter {
+            width: 100%;
+            row-gap: 2rem;
+        }
+    }
+
+    .profile-content {
+        padding: 4rem 0;
+
+        &__form-flex {
+            row-gap: 2.4rem;
+        }
+
+        &__form-block {
+            width: 100%;
+            max-width: 50rem;
+            min-height: 60rem;
+        }
+
+        &__title {
+            margin-top: 2.4rem;
+            font-size: 2.8rem;
+        }
+
+        &__form {
+            align-items: center;
+            row-gap: 1.6rem;
+
+            &-field {
+                row-gap: 0.6rem;
+            }
+
+            &-label {
+                font-size: 1.4rem;
+            }
+
+            &-input {
+                width: 40rem;
+                font-size: 1.8rem;
+            }
+        }
+
+        &__form-button-edit {
+            width: 100%;
+            max-width: 40rem;
+            height: 4.2rem;
+            font-size: 1.6rem;
+        }
+
+        &__form-button-logout {
+            margin-top: 2rem;
+            margin-left: 0;
+            width: 100%;
+            max-width: 40rem;
+            height: 4.2rem;
+            font-size: 1.6rem;
+        }
+
+        &__block-wrapper {
+            margin-top: 4rem;
+            row-gap: 2rem;
+        }
+
+        &__block {
+            min-height: 16rem;
+            row-gap: 2rem;
+        }
+
+        &__table {
+            margin-left: 2rem;
+            width: 90%;
+            max-width: 60rem;
+
+            &-th,
+            &-td {
+                padding: 0.8rem;
+                font-size: 1.6rem;
+            }
+
+            &-th span {
+                font-size: 2rem;
+            }
+
+            &-td span {
+                font-size: 1.6rem;
+            }
+        }
+
+        &__table-btns-wrapper {
+            column-gap: 1.5rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        &__table-btn {
+            width: 13rem;
+            height: 4rem;
+            font-size: 1.4rem;
+        }
+    }
+
+    .profile {
+        height: 25rem;
+        padding: 6rem 0 3rem 0;
+        border-radius: 0 0 8rem 8rem;
+
+        &__tabs-menu {
+            margin-top: 3rem;
+            column-gap: 3rem;
+        }
+
+        &__tabs-item {
+            font-size: 1.8rem;
+        }
+    }
+
+    .vacancy-detail {
+        &__card {
+            width: 69rem;
+            margin: 0 auto;
+        }
+
+        &__card-name {
+            font-size: 3rem;
+        }
+    }
+
+    .bid {
+        height: auto;
+        padding: 6rem 0;
+
+
+        &__title {
+            font-size: 2.8rem;
+        }
+
+        &__cards {
+            margin-top: 4rem;
+            grid-template-columns: repeat(2, 26.6rem);
+            column-gap: 4rem;
+            row-gap: 4rem;
+
+        }
+
+        &__card {
+            row-gap: 1.5rem;
+
+
+            &-round {
+                width: 5rem;
+                height: 5rem;
+            }
+
+            &-number {
+                font-size: 2.4rem;
+
+            }
+
+            &-name {
+                font-size: 2.4rem;
+
+            }
+
+            &-description {
+                font-size: 1.6rem;
+                min-height: auto;
+
+            }
+        }
+
+        &__form-title {
+            font-size: 2.8rem;
+        }
+    }
+
+    .details-section {
+        padding: 6rem 0 10rem 0;
+
+        &__table-block {
+            padding: 3rem 0 3rem 3rem;
+        }
+
+        &__table {
+            min-width: 60rem;
+
+            &-header {
+                font-size: 1.8rem;
+
+                &::after {
+                    right: -1.5rem;
+                    left: -3rem;
+                }
+
+                &:first-child {
+                    width: 18rem;
+                }
+
+                &:not(:first-child) {
+                    padding-left: 4rem;
+                }
+            }
+
+            &-data {
+                font-size: 1.6rem;
+
+                &_width {
+                    width: 18rem;
+                }
+
+                &:not(:first-child) {
+                    padding-left: 4rem;
+                }
+            }
+        }
+
+        &__low-block-wrapper {
+            column-gap: 3rem;
+            flex-direction: column;
+            row-gap: 2rem;
+        }
+
+        &__status-sum,
+        &__rejection-title {
+            font-size: 1.6rem;
+        }
+
+        &__rejection-textarea {
+            width: 100%;
+            max-width: 40rem;
+            height: 7rem;
+            font-size: 1.6rem;
+        }
+    }
+
+    .page-header {
+        &__link-back {
+            font-size: 1.8rem;
+        }
+
+        &__date {
+            font-size: 1.8rem;
+        }
+    }
+
+    .basket {
+        min-height: 60rem;
+        padding: 6rem 0;
+
+        &__wrapper {
+            margin-top: 4rem;
+            row-gap: 2.4rem;
+        }
+
+        &__product {
+            height: 14rem;
+        }
+
+        &__product-img-delete-name-wrapper {
+            column-gap: 1.8rem;
+        }
+
+        &__product-img-block {
+            width: 18rem;
+            height: 14rem;
+        }
+
+        &__product-name {
+            width: 24rem;
+            font-size: 1.6rem;
+        }
+
+        &__product-delete-name {
+            font-size: 1.6rem;
+        }
+
+        &__product-counter-sum-wrapper {
+            column-gap: 2rem;
+        }
+
+        &__product-counter-decrease,
+        &__product-counter-increase {
+            width: 4rem;
+            height: 3rem;
+            font-size: 2rem;
+        }
+
+        &__product-counter-value {
+            font-size: 2rem;
+        }
+
+        &__sum {
+            font-size: 1.8rem;
+        }
+
+        &__total-sum {
+            margin-top: 3rem;
+            font-size: 1.8rem;
+        }
+    }
+
+    .cookie-banner {
+        width: 95%;
+        height: 7rem;
+        bottom: -9rem;
+
+        &_visible {
+            bottom: 1.5rem;
+        }
+
+        &__wrapper {
+            column-gap: 1.5rem;
+        }
+
+        &__img-text-wrapper {
+            column-gap: 1rem;
+        }
+
+        &__img {
+            width: 4rem;
+            height: 4rem;
+        }
+
+        &__text {
+            width: 50rem;
+            font-size: 1.5rem;
+        }
+
+        &__btn {
+            width: 10rem;
+            height: 3.5rem;
+            font-size: 1.4rem;
+        }
+
+        &__btn-close-wrapper {
+            column-gap: 2rem;
+        }
+
+        &__close {
+            width: 2rem;
+            height: 2rem;
+        }
+    }
+
+    .order-form {
+        &__block {
+            margin-top: 5rem;
+        }
+    }
+
+    .order-success {
+        &__block {
+            width: auto;
+        }
+    }
+
+    .main-service {
+        .title {
+            &_width {
+                width: 30.9rem;
+              }
+        }
+
+        &__slide-descr {
+            width: 30rem;
+        }
+    }
+
+    .notification {
+        min-width: 37rem; 
+        min-height: 5rem;
+        top: 2rem;
+        right: -100%;
+
+        &_active {
+            right: 2rem; 
+        }
+
+        &__text {
+            font-size: 1.8rem; 
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        max-width: 90vw;
+    }
+
+    .header {
+        &__burger-menu {
+            width: 100%;
+            background: #000;
+            z-index: 2000;
+        }
+
+        &__menu {
+            gap: 25px;
+
+            &-link {
+                font-size: 20px;
+            }
+        }
+
+        &__buttons {
+            margin-top: 4rem;
+            gap: 2rem;
+        }
+    }
+
+    .body-fixed {
+        overflow: hidden;
+        position: fixed;
+        width: 100%;
+        height: 100%;
+    }
+
+    .promo {
+        height: 45rem;
+        padding: 4rem 0 6rem 0;
+        background: url('../images/main_mobile_bg.png') center center/cover no-repeat;
+
+        &__title {
+            margin: 0 auto;
+            text-align: center;
+            max-width: 52rem;
+        }
+
+        .description {
+            margin: 2.5rem auto 0;
+            font-size: 1.6rem;
+            line-height: 2.2rem;
+            width: 100%;
+            max-width: 48rem;
+            text-align: center;
+
+            &_color-white {
+                color: #fff;
+            }
+        }
+
+        .button {
+            margin: 3rem auto 0;
+
+        }
+    }
+
+    .title {
+        &_width {
+            width: 38.9rem;
+        }
+    }
+
+    .main-service {
+        &__slide-descr {
+            width: 34rem;
+            font-size: 1.8rem;
+        }
+    }
+
+    .about {
+        height: auto;
+        padding: 12rem 0 80px;
+
+        .description {
+            width: 53.2rem;
+        }
+
+        &__cards {
+            grid-template-columns: 1fr;
+            max-width: 500px;
+            margin: 4rem auto 0;
+            row-gap: 4rem;
+        }
+
+        &__card {
+            padding-left: 2rem;
+            gap: 4rem;
+
+            &-number {
+                font-size: 5rem;
+            }
+
+            &-title {
+                font-size: 1.7rem;
+            }
+        }
+    }
+
+    .products {
+        padding: 4rem 0 6rem 0;
+
+        &__tabs {
+            grid-template-columns: 1fr;
+            grid-template-rows: repeat(4, minmax(4rem, auto));
+            row-gap: 1.5rem;
+            width: 100%;
+            max-width: 40rem;
+            margin: 0 auto;
+        }
+
+        &__tab {
+            font-size: 1.6rem;
+            height: 4rem;
+            border-radius: 0.8rem;
+        }
+
+        &__cards {
+            grid-template-columns: repeat(auto-fit, minmax(10rem, 22rem));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        &__card {
+            &-name {
+                font-size: 1.4rem;
+            }
+
+            &-price {
+                font-size: 1.6rem;
+            }
+        }
+
+        &__title {
+            font-size: 3rem;
+            margin-bottom: 2rem;
+        }
+    }
+
+    .partners {
+        height: auto;
+        padding: 6rem 0 8rem;
+
+        &__title {
+            margin-top: 5rem;
+            font-size: 2.8rem;
+        }
+
+        &__text {
+            width: 90%;
+            margin-top: 4rem;
+        }
+
+        &__description {
+            font-size: 1.7rem;
+            line-height: 2.8rem;
+        }
+
+        &__divider {
+            margin: 4rem 3rem;
+        }
+
+        &__card {
+            padding: 3rem;
+            height: auto;
+            flex-direction: column;
+            justify-content: center;
+            row-gap: 3rem;
+
+            &-information {
+                row-gap: 1.2rem;
+                align-items: center;
+                text-align: center;
+
+                &-content {
+                    font-size: 1.4rem;
+                }
+            }
+        }
+    }
+
+    .history {
+        height: auto;
+        padding: 6rem 0;
+
+        &__title {
+            font-size: 3rem;
+
+            &_mt {
+                margin-top: 8rem;
+            }
+        }
+
+        &__text {
+            width: 90%;
+            margin-top: 4rem;
+        }
+
+        &__description {
+            font-size: 1.7rem;
+            line-height: 2.8rem;
+        }
+
+        &__divider {
+            margin: 4rem 3rem;
+        }
+
+        &__products {
+            margin-top: 4rem;
+            grid-template-columns: repeat(2, minmax(0, 30rem));
+            grid-template-rows: auto;
+            column-gap: 3rem;
+            row-gap: 3rem;
+
+            &-name {
+                margin-top: 2rem;
+                font-size: 1.8rem;
+
+                &_width {
+                    width: 100%;
+                    line-height: 2.8rem;
+                }
+            }
+        }
+
+        &__peculiarities {
+            margin-top: 4rem;
+            grid-template-columns: minmax(0, 90%);
+            row-gap: 3rem;
+            justify-content: center;
+        }
+
+        &__peculiarity {
+            padding-left: 7rem;
+            border-radius: 4rem;
+
+            &-gear {
+                &::before {
+                    top: 50%;
+                    transform: translateY(-50%);
+                    left: 2.5rem;
+                    width: 3.5rem;
+                    height: 3.5rem;
+                }
+            }
+
+            &-description {
+                width: 100%;
+                font-size: 1.6rem;
+                padding-right: 2rem;
+            }
+        }
+    }
+
+
+    .statistics {
+        height: auto;
+        padding: 8rem 0;
+
+        &__number {
+            font-size: 3.8rem;
+        }
+
+        &__title {
+            width: auto;
+            font-size: 1.8rem;
+        }
+
+        &__blocks {
+            grid-template-columns: repeat(1, minmax(0, 80%));
+            row-gap: 3rem;
+            margin: 0 auto;
+        }
+
+        &__low-blocks {
+            margin-top: 3rem;
+            grid-template-columns: repeat(1, minmax(0, 80%));
+            row-gap: 3rem;
+        }
+
+        &__block {
+            column-gap: 1.5rem;
+            justify-content: center;
+        }
+    }
+
+    .contacts {
+        height: auto;
+        padding-top: 1rem;
+
+        &__height-block {
+            margin-top: 4rem;
+            flex-direction: column;
+            align-items: center;
+            row-gap: 4rem;
+            column-gap: 0;
+        }
+
+        &__title-block {
+            justify-content: center;
+        }
+
+        &__title {
+            text-align: center;
+            font-size: 2.8rem;
+
+            &-subtitle {
+                margin-top: 1.5rem;
+                font-size: 2.8rem;
+            }
+
+            &_fz {
+                margin-top: 6rem;
+                font-size: 2.8rem;
+            }
+        }
+
+        &__address {
+            margin-top: 2rem;
+            font-size: 1.5rem;
+            line-height: 3rem;
+            width: 100%;
+            text-align: center;
+        }
+
+        &__telephone {
+            margin-top: 2rem;
+            font-size: 1.5rem;
+            text-align: center;
+            display: block;
+        }
+
+        &__email {
+            margin-top: 2rem;
+            font-size: 1.5rem;
+            text-align: center;
+            display: block;
+        }
+
+        &__table-wrapper {
+            width: 100%;
+
+            margin-top: 4rem;
+            grid-template-columns: 1fr 1fr;
+            row-gap: 0;
+        }
+
+        &__table-name {
+            font-size: 1.8rem;
+        }
+
+        &__table-information {
+            font-size: 1.5rem;
+            line-height: 2.2rem;
+        }
+
+        &__table-card {
+            &::after {
+                margin: 1.5rem 0;
+            }
+        }
+
+        &__maps {
+            margin-top: 4rem;
+        }
+
+        &__map {
+            height: 60rem;
+        }
+    }
+
+    .login {
+        height: auto;
+        padding: 5rem 0 6rem 0;
+
+        &__title {
+            font-size: 2.8rem;
+        }
+
+        &__wrapper {
+            margin-top: 4rem;
+        }
+
+        &__content {
+            column-gap: 4rem;
+            flex-direction: column;
+            align-items: center;
+            row-gap: 13rem;
+        }
+
+        &__main-block {
+            max-width: 90%;
+            min-height: 40rem;
+            padding: 2rem;
+            background: linear-gradient(to bottom, #252323 49%, transparent 49%),
+                url('../images/login_form_bg.png') bottom center/100% 65% no-repeat;
+        }
+
+        &__subtitle {
+            width: 100%;
+            margin-left: 0;
+            text-align: center;
+            font-size: 1.8rem;
+            margin-bottom: 3rem;
+        }
+
+        .text-danger {
+            width: 100%;
+        }
+
+        &__input {
+            width: 100%;
+            max-width: 40rem;
+            margin: 0 auto;
+            display: block;
+        }
+
+        &__submit-btn {
+            width: 100%;
+            max-width: 40rem;
+            height: 4.5rem;
+            margin: 0 auto;
+            display: block;
+        }
+
+        &__form-link {
+            width: 18rem;
+            height: 4.5rem;
+            font-size: 1.3rem;
+        }
+
+        &__form-link-title {
+            font-size: 1.8rem;
+            text-align: center;
+        }
+
+        &__form-link-description {
+            font-size: 1.5rem;
+            text-align: center;
+            padding: 0 1rem;
+        }
+
+        &__form-link-item {
+            font-size: 1.4rem;
+            padding-left: 3.5rem;
+
+            &::after {
+                width: 1.6rem;
+                height: 1.6rem;
+                left: 0.5rem;
+            }
+        }
+
+        &__forgot-password {
+            font-size: 1.4rem;
+            text-align: center;
+            display: block;
+            margin-top: 2rem;
+        }
+    }
+
+    .registration {
+        min-height: auto;
+        padding: 6rem 0 4rem 0;
+
+        &__title {
+            font-size: 3.2rem;
+        }
+
+        &__wrapper {
+            margin-top: 4rem;
+        }
+
+        &__main-block {
+            width: 90%;
+            min-height: 70rem;
+            padding: 2.5rem 2rem;
+            background: linear-gradient(to bottom, #252323 75%, transparent 75%),
+                url('../images/register_form_bg.png') bottom center/100% 25% no-repeat;
+        }
+
+        &__content {
+            flex-direction: column;
+            row-gap: 3rem;
+            column-gap: 0;
+        }
+
+        &__subtitle {
+            margin-left: 0;
+            font-size: 2.4rem;
+            text-align: center;
+        }
+
+        &__form {
+            margin-top: 2rem;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        &__form-group {
+            width: 100%;
+            max-width: 40rem;
+            margin-bottom: 1.5rem;
+        }
+
+        &__label {
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        &__input {
+            max-width: 40rem;
+            font-size: 1.5rem;
+        }
+
+        &__submit-btn {
+            max-width: 40rem;
+            height: 5rem;
+            font-size: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        &__form-link-wrapper {
+            row-gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        &__form-link-title {
+            font-size: 2.4rem;
+            text-align: center;
+        }
+
+        &__form-link-description {
+            font-size: 1.8rem;
+            text-align: center;
+            padding: 0 2rem;
+        }
+
+        &__form-link {
+            margin-top: 3rem;
+            width: 24rem;
+            height: 5rem;
+            font-size: 1.6rem;
+        }
+    }
+
+    .vacancy {
+        &__filter-btn {
+            width: 80%;
+        }
+
+        &__card-title,
+        &__card-price {
+            font-size: 2.5rem;
+        }
+    }
+
+
+
+    .footer {
+        padding: 3rem 0 2rem;
+
+        &__wrapper {
+            row-gap: 2.5rem;
+        }
+
+        &__logo {
+            &-link img {
+                width: 9rem;
+                height: 9rem;
+            }
+
+            &-name {
+                font-size: 1.8rem;
+                width: 25rem;
+            }
+        }
+
+        &__menu {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem 2rem;
+
+            &-link {
+                font-size: 1.6rem;
+            }
+        }
+
+        &__political-link {
+            margin-top: 1.5rem;
+            font-size: 1.6rem;
+        }
+
+        &__information {
+            width: 95%;
+            margin: 3rem auto 0;
+            font-size: 1.6rem;
+            line-height: 2.2rem;
+        }
+
+        &__contact-block {
+            margin-top: 3rem;
+            row-gap: 1.5rem;
+        }
+
+        &__address,
+        &__number,
+        &__mail,
+        a {
+            font-size: 1.6rem;
+        }
+    }
+
+    .profile {
+        height: 20rem;
+        padding: 4rem 0 2rem 0;
+        border-radius: 0 0 6rem 6rem;
+
+        &__tabs-menu {
+            margin-top: 2rem;
+            column-gap: 2rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        &__tabs-item {
+            font-size: 1.6rem;
+
+            &_active {
+                min-width: 8rem;
+                height: 4rem;
+
+                &:nth-child(2) {
+                    min-width: 16rem;
+                }
+
+                &:nth-child(3) {
+                    min-width: 18rem;
+                }
+            }
+        }
+    }
+
+    .profile-content {
+        padding: 3rem 0;
+
+        &__form-flex {
+            row-gap: 2rem;
+        }
+
+        &__form-block {
+            max-width: 45rem;
+            min-height: 55rem;
+        }
+
+        &__title {
+            margin-top: 2rem;
+            font-size: 2.4rem;
+        }
+
+        &__form {
+            row-gap: 1.4rem;
+
+            &-field {
+                row-gap: 0.5rem;
+            }
+
+            &-label {
+                font-size: 1.2rem;
+            }
+
+            &-input {
+                width: 35rem;
+                font-size: 1.6rem;
+            }
+        }
+
+        &__form-button-edit {
+            max-width: 35rem;
+            height: 4rem;
+            font-size: 1.4rem;
+        }
+
+        &__form-button-logout {
+            margin-top: 1.5rem;
+            max-width: 35rem;
+            height: 4rem;
+            font-size: 1.4rem;
+        }
+
+        &__block-wrapper {
+            margin-top: 3rem;
+            row-gap: 1.5rem;
+        }
+
+        &__block {
+            min-height: 17rem;
+            row-gap: 1.5rem;
+            padding: 1rem;
+        }
+
+        &__table {
+            margin-left: 1.5rem;
+            width: 95%;
+            max-width: 55rem;
+
+            &-th,
+            &-td {
+                padding: 0.6rem;
+                font-size: 1.4rem;
+            }
+
+            &-th span {
+                font-size: 1.8rem;
+            }
+
+            &-td span {
+                font-size: 1.4rem;
+            }
+        }
+
+        &__table-btns-wrapper {
+            column-gap: 1rem;
+        }
+
+        &__table-btn {
+            width: 12rem;
+            height: 3.8rem;
+            font-size: 1.3rem;
+        }
+    }
+
+    .vacancy-detail {
+
+        border-radius: 0 0 5rem 5rem;
+
+        &__card {
+            height: 38.2rem;
+            width: 52rem;
+
+            &-name {
+                text-align: center;
+            }
+
+            &-description {
+                text-align: center;
+            }
+
+            &-price {
+                text-align: center;
+            }
+
+            &-btn {
+                margin: 0 auto;
+                margin-top: 2rem;
+            }
+        }
+    }
+
+    .bid {
+        &__cards {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    .details-section {
+        padding: 5rem 0 8rem 0;
+
+        &__table-block {
+            padding: 2rem 0 2rem 2rem;
+        }
+
+        &__table {
+            min-width: 50rem;
+
+            &-header {
+                font-size: 1.6rem;
+
+                &::after {
+                    right: 0.1rem;
+                    left: -2rem;
+                }
+
+                &:first-child {
+                    width: 15rem;
+                }
+
+                &:not(:first-child) {
+                    padding-left: 3rem;
+                }
+            }
+
+            &-data {
+                font-size: 1.6rem;
+
+                &_width {
+                    width: 15rem;
+                }
+
+                &:not(:first-child) {
+                    padding-left: 3rem;
+                }
+            }
+        }
+
+        &__low-block-wrapper {
+            column-gap: 2rem;
+            flex-direction: column;
+            row-gap: 1.5rem;
+        }
+
+        &__status-sum,
+        &__rejection-title {
+            font-size: 1.6rem;
+        }
+
+        &__rejection-textarea {
+            width: 100%;
+            max-width: 35rem;
+            height: 6rem;
+            font-size: 1.6rem;
+        }
+    }
+
+    .page-header {
+        &__title-wrapper {
+            flex-direction: column;
+            align-items: flex-start;
+            row-gap: 1.5rem;
+        }
+
+        &__title-block {
+            width: 100%;
+        }
+
+        &__link-back-block {
+            position: static;
+            margin-bottom: 1.5rem;
+        }
+
+        &__link-back {
+            font-size: 1.6rem;
+        }
+
+        &__date {
+            margin-top: 1rem;
+            font-size: 1.6rem;
+        }
+    }
+
+    .basket {
+        min-height: 50rem;
+        padding: 4rem 0;
+
+        &__wrapper {
+            margin-top: 3rem;
+            row-gap: 5rem;
+        }
+
+        &__product {
+            height: 12rem;
+        }
+
+        &__product-img-delete-name-wrapper {
+            column-gap: 1.2rem;
+        }
+
+        &__product-img-block {
+            width: 14rem;
+            height: 12rem;
+        }
+
+        &__product-name {
+            width: 18rem;
+            font-size: 1.6rem;
+        }
+
+        &__product-delete-name {
+            font-size: 1.6rem;
+        }
+
+        &__product-counter-sum-wrapper {
+            flex-direction: column;
+            row-gap: 4rem;
+        }
+
+        &__product-counter-value {
+            font-size: 1.8rem;
+        }
+
+        &__sum {
+            font-size: 1.6rem;
+        }
+
+        &__total-sum {
+            margin-top: 2.5rem;
+            font-size: 1.6rem;
+        }
+
+    }
+
+    .cookie-banner {
+        width: 85%;
+        height: 12rem;
+        bottom: -17rem;
+
+        &_visible {
+            bottom: 1rem;
+        }
+
+        &__wrapper {
+            position: relative;
+            flex-direction: column;
+            column-gap: 1rem;
+            row-gap: 2rem;
+        }
+
+        &__img-text-wrapper {
+            column-gap: 0.8rem;
+        }
+
+        &__img {
+            width: 4rem;
+            height: 4rem;
+        }
+
+        &__text {
+            width: 40rem;
+            font-size: 1.4rem;
+        }
+
+        &__btn-close-wrapper {
+            column-gap: 1.5rem;
+        }
+
+
+        &__close {
+            right: -1.5rem;
+            position: absolute;
+            top: 1rem;
+            width: 1.8rem;
+            height: 1.8rem;
+        }
+    }
+
+    .forgot-password {
+        &__block {
+            width: auto;
+        }
+
+        &__input {
+            font-size: 1.8rem;
+            width: auto;
+        }
+
+        &__prompt {
+            text-align: center;
+            width: auto;
+            font-size: 1.8rem;
+        }
+    }
+
+    .reset-done {
+        &__description {
+            font-size: 1.8rem;
+        }
+    }
+
+    .order-form {
+        &__block {
+            width: auto;
+        }
+    }
+
+    .product {
+        &__block-img {
+            width: 40rem;
+            height: 40rem;
+        }
+    }
+
+    .main-service {
+        .title {
+            &_width {
+                width: 44.9rem;
+              }
+        }
+
+        &__slide-descr {
+            width: 40rem;
+        }
+    }
+
+    .verify {
+        &__block {
+            width: 100%;
+        }
+    }
+
+}
+
+@media (max-width: 576px) {
+    .container {
+        width: 90vw;
+    }
+
+    .description {
+        margin: 2rem auto 0;
+        font-size: 1.4rem;
+        line-height: 2rem;
+        max-width: 100%;
+        padding: 0 1.5rem;
+        text-align: center;
+    }
+
+    .title {
+        text-align: center;
+
+        &_width {
+            text-align: left;
+            width: 27.9rem;
+        }
+    }
+
+    .button {
+        margin: 2.5rem auto 0;
+        width: 18rem;
+        height: 4.5rem;
+        font-size: 1.6rem;
+    }
+
+    // Общие стили для текста
+    %mobile-text {
+        font-size: 1.6rem;
+        line-height: 2rem;
+    }
+
+    %section-padding {
+        padding: 4rem 0;
+    }
+
+    .promo {
+        height: auto;
+        padding: 3rem 0 5rem;
+
+        &__title {
+            font-size: 2.4rem;
+            line-height: 3.2rem;
+            max-width: 100%;
+        }
+    }
+
+    .about {
+        padding: 12rem 0 8rem;
+
+        .description {
+            @extend %mobile-text;
+            width: 100%;
+            line-height: 2.2rem;
+        }
+
+        &__cards {
+            grid-template-columns: 1fr;
+            max-width: 100%;
+            margin: 3rem auto 0;
+            row-gap: 3rem;
+            padding: 0 1.5rem;
+        }
+
+        &__card {
+            padding: 1.5rem;
+            gap: 2.5rem;
+
+            &-number {
+                font-size: 4rem;
+            }
+
+            &-title {
+                font-size: 1.5rem;
+                line-height: 2.2rem;
+            }
+        }
+    }
+
+
+    .registration {
+        &__form-group {
+            max-width: 20rem;
+        }
+
+        .text-danger {
+            width: 20rem;
+        }
+
+        &__input {
+            max-width: 20rem;
+        }
+
+        &__submit-btn {
+            max-width: 23rem;
+        }
+
+        &__main-block {
+            background: linear-gradient(to bottom, #252323 73%, transparent 73%), url(../images/register_form_bg.png) bottom center / 100% 27% no-repeat;
+        }
+    }
+
+    .vacancy__filter-btn {
+        width: 100%;
+    }
+
+
+    .footer {
+        padding: 2.5rem 0 2rem;
+
+        &__wrapper {
+            row-gap: 2rem;
+        }
+
+        &__logo {
+            &-link img {
+                width: 7rem;
+                height: 7rem;
+            }
+
+            &-name {
+                font-size: 1.6rem;
+                width: 20rem;
+            }
+        }
+
+        &__menu {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem 1.5rem;
+            padding: 0 1rem;
+
+            &-link {
+                @extend %mobile-text;
+            }
+        }
+
+        &__political-link {
+            margin-top: 1rem;
+            @extend %mobile-text;
+        }
+
+        &__information {
+            @extend %mobile-text;
+            width: 100%;
+            margin: 2rem auto 0;
+            padding: 0 1.5rem;
+        }
+
+        &__contact-block {
+            width: 100%;
+            margin: 2rem auto 0;
+            row-gap: 1rem;
+        }
+
+        &__address,
+        &__number,
+        &__mail,
+        a {
+            @extend %mobile-text;
+        }
+
+        &__address {
+            width: 100%;
+            margin: 0 auto;
+        }
+    }
+
+    .history {
+        height: auto;
+        padding: 4rem 0;
+
+        &__title {
+            font-size: 2.4rem;
+            text-align: center;
+
+            &_mt {
+                margin-top: 4rem;
+            }
+        }
+
+        &__text {
+            width: 100%;
+            margin-top: 3rem;
+            padding: 0 1.5rem;
+        }
+
+        &__description {
+            @extend %mobile-text;
+            margin-top: 1.2rem;
+            line-height: 2.4rem;
+            text-align: center;
+        }
+
+        &__divider {
+            margin: 3rem 2rem;
+        }
+
+        &__products {
+            margin-top: 3rem;
+            grid-template-columns: 1fr;
+            row-gap: 2.5rem;
+            padding: 0 1.5rem;
+
+            &-card img {
+                width: 100%;
+                border-radius: 2rem;
+            }
+
+            &-name {
+                margin-top: 1.5rem;
+                font-size: 1.6rem;
+
+                &_width {
+                    width: 100%;
+                    line-height: 2.4rem;
+                }
+            }
+        }
+
+        &__peculiarities {
+            margin-top: 3rem;
+            grid-template-columns: 1fr;
+            grid-template-rows: auto;
+            row-gap: 2rem;
+            padding: 0 1.5rem;
+        }
+
+        &__peculiarity {
+            padding: 1.5rem 1.5rem 1.5rem 6rem;
+            border-radius: 3rem;
+            min-height: 7rem;
+
+            &-gear::before {
+                top: 50%;
+                transform: translateY(-50%);
+                left: 2rem;
+                width: 3rem;
+                height: 3rem;
+            }
+
+            &-description {
+                width: 100%;
+                font-size: 1.4rem;
+                line-height: 2rem;
+            }
+        }
+    }
+
+    .profile {
+        height: auto;
+        padding: 2rem 0 1rem 0;
+        border-radius: 0 0 4rem 4rem;
+
+        &__tabs-menu {
+            margin-top: 1.5rem;
+            column-gap: 1rem;
+            row-gap: 1.5rem;
+        }
+
+        &__tabs-item {
+            font-size: 1.6rem;
+
+            &_active {
+                min-width: 9rem;
+                height: 3.5rem;
+
+                &:nth-child(2) {
+                    min-width: 16rem;
+                }
+
+                &:nth-child(3) {
+                    min-width: 18rem;
+                }
+            }
+        }
+    }
+
+    .profile-content {
+        min-height: 55rem;
+        padding: 2rem 0;
+
+        &__form-flex {
+            row-gap: 1.5rem;
+        }
+
+        &__form-block {
+            max-width: 35rem;
+            min-height: 55rem;
+        }
+
+        &__title {
+            margin-top: 1.5rem;
+            font-size: 2rem;
+        }
+
+        &__form {
+            row-gap: 1.2rem;
+
+            &-field {
+                row-gap: 0.4rem;
+            }
+
+            &-label {
+                font-size: 1.4rem;
+            }
+
+            &-input {
+                width: 24rem;
+                font-size: 1.6rem;
+            }
+        }
+
+        &__form-button-edit {
+            margin-top: 2rem;
+            width: 28rem;
+            font-size: 1.6rem;
+
+            img {
+                display: none;
+            }
+        }
+
+        &__form-button-logout {
+            width: 28rem;
+            font-size: 1.6rem;
+        }
+
+        &__block-wrapper {
+            margin-top: 2rem;
+            row-gap: 1rem;
+        }
+
+        &__block {
+            min-height: 28rem;
+            row-gap: 1rem;
+        }
+
+        &__table {
+            margin-left: 1rem;
+            width: 100%;
+            max-width: 45rem;
+            display: flex;
+            flex-direction: column;
+            row-gap: 1rem;
+
+            &-th,
+            &-td {
+                padding: 0.5rem;
+                font-size: 1.6rem;
+                text-align: left;
+                width: 100%;
+                display: block;
+            }
+
+
+            &-td {
+                margin-bottom: 0.5rem;
+            }
+
+            &-th span {
+                font-size: 1.6rem;
+            }
+
+            &-td span {
+                font-size: 1.6rem;
+            }
+        }
+
+        &__table-btns-wrapper {
+            column-gap: 0.8rem;
+            flex-wrap: wrap;
+        }
+
+        &__table-btn {
+            width: 13rem;
+            font-size: 1.6rem;
+        }
+    }
+
+    .vacancy-detail {
+        height: auto;
+        padding: 10rem 0 4rem 0;
+        border-radius: 0 0 5rem 5rem;
+
+        &__card {
+            width: 90%;
+            height: auto;
+            padding: 2rem;
+
+            &-name {
+                font-size: 2.5rem;
+            }
+
+            &-description {
+                font-size: 1.6rem;
+            }
+
+            &-price {
+                font-size: 2rem;
+            }
+
+            &-btn {
+                width: 18rem;
+                height: 4rem;
+                font-size: 1.6rem;
+            }
+        }
+    }
+
+    .bid {
+        height: auto;
+        padding: 5rem 0;
+
+        .text-danger {
+            width: 100%;
+        }
+
+        &__title {
+            font-size: 2.4rem;
+        }
+
+        &__cards {
+            grid-template-columns: repeat(1, 1fr);
+            grid-template-rows: repeat(3, minmax(23.3rem, auto));
+            column-gap: 0;
+            row-gap: 2rem;
+        }
+
+        &__card {
+            width: 100%;
+            max-width: 26.6rem;
+            margin: 0 auto;
+
+            &-number,
+            &-name {
+                font-size: 2.4rem;
+            }
+
+            &-description {
+                width: 100%;
+                max-width: 21rem;
+            }
+        }
+
+        &__form-block {
+            width: 100%;
+            max-width: 91.8rem;
+            height: auto;
+            padding: 2rem;
+        }
+
+        &__form-title {
+            margin-top: 3rem;
+            font-size: 2.4rem;
+        }
+
+        &__section-title {
+            font-size: 1.8rem;
+        }
+
+        &__input,
+        &__textarea {
+            width: 100%;
+            max-width: 46.9rem;
+        }
+
+        &__textarea {
+            height: 10rem;
+        }
+
+        &__submit-button {
+            font-size: 1.6rem;
+        }
+    }
+
+    .details-section {
+        padding: 3rem 0 5rem 0;
+
+        &__table-block {
+            padding: 1rem 0;
+        }
+
+        &__table {
+            display: block;
+            min-width: 100%;
+
+            &-header {
+
+                &::after {
+                    display: none;
+                }
+            }
+
+            &-header:not(:first-child) {
+                padding-left: 0;
+            }
+
+            &-row {
+                display: flex;
+                flex-direction: column;
+                margin-bottom: 1.5rem;
+                border: 1px solid #ddd;
+                border-radius: 0.5rem;
+                padding: 1rem;
+
+            }
+
+            &-header,
+            &-data {
+                display: flex;
+                flex-direction: column;
+                width: 100%;
+                padding: 0.5rem 0;
+                border-bottom: none;
+                text-align: left;
+
+                &:not(:first-child) {
+                    padding-left: 0;
+                }
+
+
+            }
+        }
+
+        &__table-row:first-child {
+            .details-section__table-data {
+                padding-top: 1.3rem;
+            }
+        }
+
+        &-row:first-child &-data {
+            padding-top: 1.3rem;
+        }
+
+        &-data:not(:first-child) {
+            padding-left: 0;
+        }
+
+        &__low-block-wrapper {
+            column-gap: 1rem;
+            row-gap: 1rem;
+        }
+
+        &__status-sum,
+        &__rejection-title {
+            font-size: 1.6rem;
+        }
+
+        &__rejection-textarea {
+            max-width: 100%;
+            height: 5rem;
+            font-size: 1.6rem;
+        }
+    }
+
+    .basket {
+        min-height: auto;
+        padding: 3rem 0;
+
+        &__wrapper {
+            margin-top: 2rem;
+            row-gap: 16rem;
+        }
+
+        &__product {
+            flex-direction: column;
+            row-gap: 5rem;
+            height: 10rem;
+        }
+
+        &__product-img-delete-name-wrapper {
+            column-gap: 1rem;
+        }
+
+        &__product-img-block {
+            width: 10rem;
+            height: 10rem;
+        }
+
+        &__product-name {
+            width: 12rem;
+            font-size: 1.6rem;
+            display: -webkit-box;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 2;
+            line-clamp: 2;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        &__product-delete-name {
+            font-size: 1.6rem;
+        }
+
+        &__product-counter-sum-wrapper {
+            row-gap: 2rem;
+
+            &::after {
+                content: '';
+                display: block;
+                width: 200%;
+                height: 1px;
+                bottom: -1.5rem;
+                position: absolute;
+                background-color: #fff;
+            }
+        }
+
+        &__product-counter-value {
+            font-size: 1.6rem;
+        }
+
+        &__sum {
+            font-size: 1.6rem;
+        }
+
+        &__total-sum {
+            text-align: center;
+            margin-top: 16rem;
+            font-size: 1.6rem;
+        }
+
+        &__checkout-button {
+            margin: 0 auto;
+            margin-top: 2rem;
+        }
+    }
+
+    .cookie-banner {
+        width: 90%;
+        height: auto;
+        padding: 1.5rem;
+        bottom: -28rem;
+
+        &_visible {
+            bottom: 2rem;
+        }
+
+        &__wrapper {
+            flex-direction: column;
+            row-gap: 1.5rem;
+            align-items: center;
+        }
+
+        &__img-text-wrapper {
+            column-gap: 0.6rem;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        &__img {
+            width: 4rem;
+            height: 4rem;
+        }
+
+        &__text {
+            width: 100%;
+            font-size: 1.4rem;
+            margin-top: 0.5rem;
+        }
+
+        &__btn {
+
+            height: 3.2rem;
+            font-size: 1.3rem;
+        }
+
+        &__btn-close-wrapper {
+            flex-direction: column;
+            row-gap: 1rem;
+
+
+        }
+
+        &__close {
+            top: -0.5rem;
+            right: 0.2rem;
+        }
+    }
+
+    .reset-done {
+        &__block {
+            height: 30rem;
+
+            &_height {
+                height: 25rem;
+            }
+        }
+
+        &__back-btn {
+            width: 25.4rem;
+            font-size: 1.6rem;
+        }
+
+        &__title-mail-wrapper {
+            flex-direction: column;
+            row-gap: 2rem;
+        }
+
+        &__description {
+            margin-top: 2rem;
+        }
+
+        &__btn-wrapper {
+            margin-top: 2rem;
+        }
+    }
+
+    .order-form {
+        padding: 5rem 0;
+
+        &__block {
+            width: 90%;
+            min-height: 46rem;
+            margin-top: 4rem;
+        }
+
+        &__form {
+            width: 90%;
+        }
+
+        &__input {
+            font-size: 1.8rem;
+            width: 100%;
+        }
+
+        &__form-btn {
+            margin-top: 3rem;
+            font-size: 1.6rem;
+        }
+    }
+
+    .order-success {
+        &__description {
+            font-size: 1.8rem;
+        }
+
+        &__btn {
+            width: 27.2rem;
+            font-size: 1.6rem;
+        }
+    }
+
+    .product {
+        padding: 4rem 0 6rem 0;
+
+        &__content {
+            row-gap: 3rem;
+        }
+
+        &__block-img {
+            width: 100%;
+            height: auto;
+            max-width: 35rem;
+        }
+
+        &__block-content {
+            width: auto;
+            margin-top: 2rem;
+        }
+
+        &__price-btn-wrapper {
+            flex-direction: column;
+            row-gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        &__btn {
+            width: 100%;
+            max-width: 20rem;
+            height: 4rem;
+            font-size: 1.6rem;
+        }
+
+        &__characteristics {
+            margin: 1rem 0 0 0;
+            align-items: center;
+
+            &-item {
+                font-size: 1.6rem;
+            }
+        }
+    }
+
+    .main-service {
+        .title {
+            &_width {
+                width: 25.9rem;
+              }
+        }
+
+        &__slide-descr {
+            width: 28rem;
+        }
+
+        &__slide-text {
+            left: 2rem;
+        }
+    }
+
+    .notification {
+        min-width: 28rem; 
+        min-height: 5rem;
+        border-radius: 0.8rem; 
+        top: -100%; 
+        left: 50%; 
+        transform: translateX(-50%);
+        transition: top 0.5s ease-in-out;
+
+        &_active {
+            top: 2rem; 
+        }
+
+        &__text {
+            text-align: center;
+            font-size: 1.6rem; 
+        }
+    }
+
+    .forgot-password {
+        .text-danger {
+            width: auto;
+        }
+    }
+
+    .verify {
+        height: auto;
+
+        &__btn {
+            font-size: 1.6rem;
+
+            &-cancel {
+                width: 93%;
+            }
+        }
+
+        &__description {
+            font-size: 1.8rem;
+        }
+    }
+}

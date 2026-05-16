@@ -1,0 +1,58 @@
+.reset-done {
+    height: 47rem;
+    padding: 10rem 0;
+    background: url('../images/forgot_effect_bg.png') center center/cover no-repeat;
+
+    &__block {
+        width: 86.5rem;
+        height: 27rem;
+        background-color: var(--primary-color);
+        border-radius: 1.2rem;
+        margin: 0 auto;
+    }
+
+    &__title-mail-wrapper {
+        padding-top: 2.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        column-gap: 0.5rem;
+    }
+
+    &__mail-img {
+        width: 3.3rem;
+        height: 2.8rem;
+    }
+
+    &__description {
+        margin-top: 4rem;
+        font-size: 2rem;
+        font-style: normal;
+        font-weight: 400;
+        text-align: center;
+        color: var(--gray-color-text);
+    }
+
+    &__btn-wrapper {
+        margin-top: 4.4rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        column-gap: 1.6rem;
+    }
+
+    &__back-btn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 31.4rem;
+        height: 4.8rem;
+        border-radius: 3rem;
+        background-color: var(--btn-color-blue);
+        text-decoration: none;
+        font-size: 1.8rem;
+        font-style: normal;
+        font-weight: 500;
+        color: var(--text-color);
+    }
+}

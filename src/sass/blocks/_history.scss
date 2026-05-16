@@ -1,0 +1,107 @@
+.history {
+  height: 298rem;
+  background-color: var(--bg-color);
+  padding: 10.2rem 0 10rem 0;
+
+  &__title {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 4.5rem;
+    text-align: center;
+    color: var(--text-color);
+
+    &_mt {
+      margin-top: 11.9rem;
+    }
+  }
+
+  &__text {
+    width: 1205px;
+    margin: 0 auto;
+    margin-top: 6rem;
+  }
+
+  &__description {
+    margin-top: 1.6rem;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 1.9rem;
+    line-height: 31px;
+    text-align: center;
+    color: var(--text-color);
+  }
+
+  &__divider {
+    margin: 6rem 6rem;
+    background-color: var(--bg-color-white);
+  }
+
+  &__products {
+    margin-top: 6rem;
+    display: grid;
+    grid-template-columns: 35.3rem 35.3rem 35.3rem;
+    grid-template-rows: repeat(3, minmax(34.2rem, auto));
+    column-gap: 9.1rem;
+    row-gap: 4.8rem;
+    justify-content: center;
+
+    &-card img {
+      object-fit: cover;
+      border-radius: 3rem;
+    }
+
+    &-name {
+      margin-top: 2.4rem;
+      font-style: normal;
+      font-weight: 400;
+      font-size: 2rem;
+      text-align: center;
+      color: var(--text-color);
+
+      &_width {
+        line-height: 3.1rem;
+        width: 37.3rem;
+      }
+    }
+  }
+
+  &__peculiarities {
+    margin-top: 6rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 62.7rem));
+    grid-template-rows: repeat(5, 8rem);
+    grid-auto-rows: minmax(8rem, auto);
+    row-gap: 5rem;
+    column-gap: 18.7rem;
+  }
+
+  &__peculiarity {
+    display: flex;
+    align-items: center;
+    padding-left: 8.6rem;
+    position: relative;
+    background-color: var(--bg-peculiarity-color);
+    border-radius: 5.3rem;
+
+    &-gear {
+      &::before {
+        content: "";
+        position: absolute;
+        top: 1.9rem;
+        left: 3.4rem;
+        display: block;
+        background: url("../icons/gear.svg") center center/cover no-repeat;
+        width: 4.2rem;
+        height: 4.2rem;
+      }
+    }
+
+    &-description {
+      width: 50.1rem;
+      font-style: normal;
+      font-weight: 500;
+      font-size: 1.8rem;
+      color: var(--color-black);
+    }
+  }
+}

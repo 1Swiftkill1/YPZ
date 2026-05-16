@@ -1,0 +1,43 @@
+.about {
+  height: 178rem;
+  background-color: var(--bg-color);
+  padding: 8rem 0 134px;
+
+  &__cards {
+    margin-top: 6rem;
+    display: grid;
+    grid-template-columns: repeat(2, 500px);
+    grid-auto-rows: minmax(143px, auto);
+    row-gap: 6.4rem;
+    justify-content: space-between;
+
+    &_rows {
+      grid-template-rows: repeat(2, minmax(143px, auto));
+    }
+  }
+
+  &__card {
+    padding-left: 2.7rem;
+    display: flex;
+    align-items: center;
+    gap: 6rem;
+    border-radius: 4rem;
+    background-color: var(--primary-color);
+
+    &-number,
+    &-title {
+      font-style: normal;
+      color: var(--text-color);
+    }
+
+    &-number {
+      font-weight: 700;
+      font-size: 6.5rem;
+    }
+
+    &-title {
+      font-weight: 500;
+      font-size: 1.9rem;
+    }
+  }
+}

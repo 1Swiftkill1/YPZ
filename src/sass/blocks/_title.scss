@@ -1,0 +1,27 @@
+.title {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 4.5rem;
+  color: var(--text-color);
+
+  &_center {
+    text-align: center;
+  }
+
+  &_mt {
+    margin-top: 4.8rem;
+  }
+
+  &_width {
+    width: 52.9rem;
+  }
+
+  &_fz40px {
+    font-size: 4rem;
+  }
+
+  &_white-color {
+    color: var(--white-color-text);
+  }
+
+}
